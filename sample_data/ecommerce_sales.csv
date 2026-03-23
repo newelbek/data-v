@@ -1,0 +1,1521 @@
+OrderID,OrderDate,Product,Category,Price,Quantity,CustomerAge,Rating,Region,PaymentMethod
+1001,2024-01-01 00:00:00,Monitor,Peripherals,7.81,8,45.0,4.9,North,Bank Transfer
+1002,2024-01-01 04:00:00,Headphones,Accessories,812.17,10,34.0,2.1,Central,Credit Card
+1003,2024-01-01 08:00:00,Charger,Accessories,36.37,8,45.0,2.6,Central,Cash
+1004,2024-01-01 12:00:00,Monitor,Peripherals,17.08,2,58.0,3.7,South,Bank Transfer
+1005,2024-01-01 16:00:00,Tablet,Peripherals,43.26,11,19.0,,West,Cash
+1006,2024-01-01 20:00:00,Keyboard,Peripherals,19.17,13,42.0,2.7,Central,PayPal
+1007,2024-01-02 00:00:00,Charger,Accessories,,7,67.0,2.2,South,Credit Card
+1008,2024-01-02 04:00:00,Charger,Peripherals,214.36,14,58.0,4.8,,Cash
+1009,2024-01-02 08:00:00,Monitor,Peripherals,20.22,8,23.0,3.7,Central,PayPal
+1010,2024-01-02 12:00:00,Phone,Electronics,97.46,8,28.0,1.5,,Bank Transfer
+1011,2024-01-02 16:00:00,Tablet,Electronics,11.79,11,,1.3,North,Credit Card
+1012,2024-01-02 20:00:00,Monitor,Accessories,153.39,10,23.0,2.9,North,Credit Card
+1013,2024-01-03 00:00:00,Tablet,Peripherals,82.78,11,62.0,1.9,Central,Bank Transfer
+1014,2024-01-03 04:00:00,Tablet,Peripherals,160.16,13,28.0,2.0,,Bank Transfer
+1015,2024-01-03 08:00:00,Keyboard,Electronics,48.31,7,31.0,4.5,North,Credit Card
+1016,2024-01-03 12:00:00,Charger,Accessories,35.33,5,19.0,1.4,North,Cash
+1017,2024-01-03 16:00:00,Headphones,Electronics,$123.48,1,57.0,3.9,Central,Credit Card
+1018,2024-01-03 20:00:00,Keyboard,Electronics,14.76,12,20.0,2.1,East,Bank Transfer
+1019,2024-01-04 00:00:00,Keyboard,Electronics,,9,52.0,4.0,South,Cash
+1020,2024-01-04 04:00:00,Tablet,Electronics,54.33,13,50.0,,,PayPal
+1021,2024-01-04 08:00:00,Case,Peripherals,36.98,7,41.0,1.0,East,Credit Card
+1022,2024-01-04 12:00:00,Charger,Peripherals,95.0,2,36.0,3.0,West,Bank Transfer
+1023,2024-01-04 16:00:00,Phone,Electronics,,6,35.0,1.6,East,PayPal
+1024,2024-01-04 20:00:00,Keyboard,Accessories,,2,66.0,4.5,Central,Credit Card
+1025,2024-01-05 00:00:00,Headphones,Accessories,150.19,1,69.0,4.5,West,Credit Card
+1026,2024-01-05 04:00:00,Case,Accessories,75.27,14,41.0,2.7,West,Cash
+1027,2024-01-05 08:00:00,Case,Accessories,89.53,7,62.0,2.8,East,Bank Transfer
+1028,2024-01-05 12:00:00,Phone,Electronics,48.59,13,52.0,,Central,PayPal
+1029,2024-01-05 16:00:00,Keyboard,Peripherals,86.92,2,18.0,3.9,North,Credit Card
+1030,2024-01-05 20:00:00,Headphones,Accessories,64.5,13,53.0,2.4,East,Cash
+1031,2024-01-06 00:00:00,Charger,Electronics,75.58,14,42.0,2.1,North,PayPal
+1032,2024-01-06 04:00:00,Laptop,Accessories,46.21,14,62.0,2.7,East,PayPal
+1033,2024-01-06 08:00:00,Headphones,Accessories,122.6,2,66.0,1.4,North,Credit Card
+1034,2024-01-06 12:00:00,Phone,Electronics,26.83,13,60.0,4.0,East,PayPal
+1035,2024-01-06 16:00:00,Case,Peripherals,53.61,11,51.0,1.1,West,Credit Card
+1036,2024-01-06 20:00:00,Charger,Peripherals,202.71,5,42.0,3.6,South,Cash
+1037,2024-01-07 00:00:00,Headphones,Electronics,21.14,14,33.0,1.7,West,Cash
+1038,2024-01-07 04:00:00,Laptop,Peripherals,6.28,5,51.0,1.9,North,PayPal
+1039,2024-01-07 08:00:00,Laptop,Electronics,78.76,7,46.0,3.5,Central,Credit Card
+1040,2024-01-07 12:00:00,Tablet,Electronics,42.23,1,36.0,5.0,West,Bank Transfer
+1041,2024-01-07 16:00:00,Tablet,Electronics,150.03,8,40.0,,South,Cash
+1042,2024-01-07 20:00:00,Monitor,Peripherals,47.92,3,36.0,1.9,North,Credit Card
+1043,2024-01-08 00:00:00,Phone,Electronics,29.83,4,42.0,1.7,West,Credit Card
+1044,2024-01-08 04:00:00,Keyboard,Accessories,50.61,9,33.0,,East,Credit Card
+1045,2024-01-08 08:00:00,Headphones,Peripherals,162.89,4,68.0,2.8,Central,PayPal
+1046,2024-01-08 12:00:00,Headphones,Peripherals,97.06,10,26.0,1.5,North,Bank Transfer
+1047,2024-01-08 16:00:00,Keyboard,Peripherals,4.79,12,18.0,4.4,West,PayPal
+1048,2024-01-08 20:00:00,Monitor,Peripherals,65.74,5,59.0,4.3,North,Cash
+1049,2024-01-09 00:00:00,Case,Accessories,69.11,7,36.0,4.9,East,PayPal
+1050,2024-01-09 04:00:00,Case,Peripherals,53.61,4,50.0,4.6,South,Credit Card
+1051,2024-01-09 08:00:00,Monitor,Peripherals,29.64,14,51.0,4.4,West,PayPal
+1052,2024-01-09 12:00:00,Case,Electronics,180.28,1,33.0,1.2,North,Credit Card
+1053,2024-01-09 16:00:00,Tablet,Peripherals,189.43,9,61.0,1.4,North,Bank Transfer
+1054,2024-01-09 20:00:00,Headphones,,6.03,4,57.0,3.3,North,PayPal
+1055,2024-01-10 00:00:00,Monitor,Accessories,24.58,9,35.0,3.1,South,PayPal
+1056,2024-01-10 04:00:00,Headphones,Accessories,47.24,6,51.0,2.8,North,PayPal
+1057,2024-01-10 08:00:00,Keyboard,Accessories,140.96,1,42.0,,Central,Credit Card
+1058,2024-01-10 12:00:00,Laptop,Peripherals,56.53,12,62.0,2.7,Central,Credit Card
+1059,2024-01-10 16:00:00,Tablet,Peripherals,27.56,3,23.0,3.3,North,PayPal
+1060,2024-01-10 20:00:00,Charger,Accessories,111.0,11,38.0,1.0,Central,PayPal
+1061,2024-01-11 00:00:00,Tablet,Accessories,44.2,2,23.0,2.0,West,Bank Transfer
+1062,2024-01-11 04:00:00,Monitor,Peripherals,48.55,9,49.0,3.1,Central,Bank Transfer
+1063,2024-01-11 08:00:00,Charger,Accessories,53.14,12,58.0,3.9,North,Cash
+1064,2024-01-11 12:00:00,Laptop,Electronics,96.96,1,65.0,1.7,East,Bank Transfer
+1065,2024-01-11 16:00:00,Monitor,Accessories,40.1,13,60.0,,West,Bank Transfer
+1066,2024-01-11 20:00:00,Phone,Accessories,108.52,14,56.0,3.9,South,Bank Transfer
+1067,2024-01-12 00:00:00,Headphones,Electronics,50.75,9,48.0,2.8,North,Credit Card
+1068,2024-01-12 04:00:00,Laptop,Electronics,18.78,9,59.0,1.1,South,Bank Transfer
+1069,2024-01-12 08:00:00,Headphones,Peripherals,52.63,8,27.0,2.8,East,Bank Transfer
+1070,2024-01-12 12:00:00,Case,Peripherals,19.78,8,47.0,2.2,South,PayPal
+1071,2024-01-12 16:00:00,Phone,Electronics,56.88,11,69.0,4.7,North,Credit Card
+1072,2024-01-12 20:00:00,Phone,Electronics,125.15,14,35.0,1.5,North,Cash
+1073,2024-01-13 00:00:00,Laptop,Peripherals,18.66,12,41.0,3.6,East,Cash
+1074,2024-01-13 04:00:00,Phone,Accessories,78.59,1,69.0,1.2,North,Bank Transfer
+1075,2024-01-13 08:00:00,Charger,Electronics,23.83,11,26.0,2.8,East,Cash
+1076,2024-01-13 12:00:00,Phone,Peripherals,66.8,8,48.0,3.2,East,Cash
+1077,2024-01-13 16:00:00,Headphones,Accessories,129.05,10,32.0,2.2,North,Cash
+1078,2024-01-13 20:00:00,Headphones,Electronics,$6.49,14,21.0,2.8,Central,Bank Transfer
+1079,2024-01-14 00:00:00,Monitor,Accessories,17.91,3,57.0,1.7,East,Cash
+1080,2024-01-14 04:00:00,Headphones,Peripherals,37.75,11,26.0,2.2,North,Bank Transfer
+1081,2024-01-14 08:00:00,Monitor,Electronics,74.82,7,62.0,3.5,Central,PayPal
+1082,2024-01-14 12:00:00,Headphones,Accessories,46.23,11,26.0,2.2,East,PayPal
+1083,2024-01-14 16:00:00,Charger,Electronics,52.15,1,43.0,4.6,Central,Cash
+1084,2024-01-14 20:00:00,Keyboard,Accessories,421.15,1,21.0,3.5,West,PayPal
+1085,2024-01-15 00:00:00,Monitor,Peripherals,,10,34.0,2.8,West,Bank Transfer
+1086,2024-01-15 04:00:00,Tablet,,169.95,13,33.0,1.2,Central,PayPal
+1087,2024-01-15 08:00:00,Case,Electronics,38.48,5,32.0,3.0,East,Cash
+1088,2024-01-15 12:00:00,Laptop,Accessories,94.58,5,52.0,4.1,North,Bank Transfer
+1089,2024-01-15 16:00:00,Headphones,,,8,69.0,2.1,South,Credit Card
+1090,2024-01-15 20:00:00,Phone,Electronics,108.71,7,22.0,4.2,North,Bank Transfer
+1091,2024-01-16 00:00:00,Keyboard,Accessories,79.24,8,22.0,2.0,South,PayPal
+1092,2024-01-16 04:00:00,Headphones,Accessories,270.19,6,37.0,4.3,South,Credit Card
+1093,2024-01-16 08:00:00,Phone,Accessories,168.14,6,32.0,1.3,East,Bank Transfer
+1094,2024-01-16 12:00:00,Case,Peripherals,24.55,2,35.0,,Central,Credit Card
+1095,2024-01-16 16:00:00,Case,Electronics,73.3,6,64.0,3.0,North,Credit Card
+1096,2024-01-16 20:00:00,Case,Electronics,9.8,5,19.0,2.2,Central,Credit Card
+1097,2024-01-17 00:00:00,Phone,Peripherals,31.81,13,46.0,2.1,West,Bank Transfer
+1098,2024-01-17 04:00:00,Headphones,Accessories,,3,30.0,2.7,East,PayPal
+1099,2024-01-17 08:00:00,Case,Peripherals,29.9,6,21.0,5.0,,Bank Transfer
+1100,2024-01-17 12:00:00,Charger,Peripherals,71.76,8,59.0,1.9,West,PayPal
+1101,2024-01-17 16:00:00,Monitor,Peripherals,53.87,9,62.0,,North,Bank Transfer
+1102,2024-01-17 20:00:00,Phone,Electronics,93.36,1,27.0,3.3,West,Bank Transfer
+1103,2024-01-18 00:00:00,Phone,Peripherals,35.72,3,48.0,3.0,North,Bank Transfer
+1104,2024-01-18 04:00:00,Headphones,Electronics,21.32,3,58.0,3.1,South,PayPal
+1105,2024-01-18 08:00:00,Phone,Electronics,239.4,11,25.0,3.7,East,Bank Transfer
+1106,2024-01-18 12:00:00,Phone,Electronics,33.26,8,20.0,2.1,North,Credit Card
+1107,2024-01-18 16:00:00,Case,Accessories,105.64,1,65.0,4.6,Central,Bank Transfer
+1108,2024-01-18 20:00:00,,Electronics,229.35,5,63.0,2.7,Central,Credit Card
+1109,2024-01-19 00:00:00,Case,Electronics,64.24,3,26.0,1.5,East,Cash
+1110,2024-01-19 04:00:00,Monitor,Accessories,23.19,2,47.0,4.0,West,Cash
+1111,2024-01-19 08:00:00,Keyboard,Electronics,45.67,8,28.0,3.6,West,PayPal
+1112,2024-01-19 12:00:00,Monitor,Peripherals,151.04,3,52.0,2.3,North,PayPal
+1113,2024-01-19 16:00:00,Keyboard,Peripherals,67.1,7,54.0,3.5,West,Cash
+1114,2024-01-19 20:00:00,Case,Electronics,16.36,12,59.0,1.9,East,Bank Transfer
+1115,2024-01-20 00:00:00,Monitor,Accessories,99.15,11,30.0,2.8,North,Bank Transfer
+1116,2024-01-20 04:00:00,Headphones,Peripherals,117.86,1,53.0,4.6,South,Bank Transfer
+1117,2024-01-20 08:00:00,Laptop,Accessories,38.27,6,30.0,1.5,West,Cash
+1118,2024-01-20 12:00:00,Case,Accessories,100.51,3,29.0,2.5,West,Credit Card
+1119,2024-01-20 16:00:00,Keyboard,Peripherals,69.76,8,54.0,4.3,North,PayPal
+1120,2024-01-20 20:00:00,Charger,Accessories,44.82,6,27.0,4.9,Central,Credit Card
+1121,2024-01-21 00:00:00,Keyboard,Peripherals,14.98,12,26.0,2.8,West,Cash
+1122,2024-01-21 04:00:00,Charger,Accessories,160.45,2,69.0,3.0,East,Credit Card
+1123,2024-01-21 08:00:00,Phone,Peripherals,116.65,6,24.0,,West,Bank Transfer
+1124,2024-01-21 12:00:00,Monitor,Electronics,97.89,7,19.0,,South,Bank Transfer
+1125,2024-01-21 16:00:00,Charger,Peripherals,255.83,5,40.0,4.4,West,Credit Card
+1126,2024-01-21 20:00:00,Keyboard,,140.5,3,56.0,1.7,Central,Cash
+1127,2024-01-22 00:00:00,Phone,Peripherals,108.48,4,57.0,2.7,West,Credit Card
+1128,2024-01-22 04:00:00,Laptop,Peripherals,5.97,4,56.0,2.9,North,Bank Transfer
+1129,2024-01-22 08:00:00,Headphones,Accessories,180.71,6,38.0,4.2,West,Bank Transfer
+1130,2024-01-22 12:00:00,Headphones,Electronics,59.33,10,40.0,3.4,Central,Cash
+1131,2024-01-22 16:00:00,Headphones,Peripherals,74.63,1,46.0,3.6,North,Credit Card
+1132,2024-01-22 20:00:00,,Accessories,75.14,11,31.0,5.0,East,Bank Transfer
+1133,2024-01-23 00:00:00,Laptop,Electronics,118.37,4,43.0,1.3,North,Bank Transfer
+1134,2024-01-23 04:00:00,Charger,Electronics,167.7,10,68.0,1.9,South,Credit Card
+1135,2024-01-23 08:00:00,Monitor,Electronics,102.95,13,22.0,2.6,North,Credit Card
+1136,2024-01-23 12:00:00,Charger,Electronics,87.82,4,48.0,2.4,East,PayPal
+1137,2024-01-23 16:00:00,Laptop,Peripherals,68.82,10,42.0,1.1,,Cash
+1138,2024-01-23 20:00:00,Laptop,Peripherals,1.91,1,48.0,1.4,North,Cash
+1139,2024-01-24 00:00:00,Monitor,Accessories,,9,67.0,3.7,North,Credit Card
+1140,2024-01-24 04:00:00,Laptop,Accessories,21.29,4,37.0,4.5,North,Cash
+1141,2024-01-24 08:00:00,Keyboard,Accessories,183.23,7,61.0,3.1,North,Bank Transfer
+1142,2024-01-24 12:00:00,Laptop,Electronics,101.4,12,34.0,3.2,East,Credit Card
+1143,2024-01-24 16:00:00,Headphones,Electronics,34.53,14,62.0,2.0,Central,Credit Card
+1144,2024-01-24 20:00:00,Keyboard,Peripherals,38.18,3,19.0,4.1,Central,Credit Card
+1145,2024-01-25 00:00:00,Keyboard,Electronics,,10,42.0,4.0,North,PayPal
+1146,2024-01-25 04:00:00,Monitor,Electronics,36.17,12,30.0,3.4,East,Cash
+1147,2024-01-25 08:00:00,Tablet,Electronics,12.88,3,56.0,1.9,East,PayPal
+1148,2024-01-25 12:00:00,Tablet,Accessories,10.37,14,45.0,1.4,North,Bank Transfer
+1149,2024-01-25 16:00:00,Laptop,Accessories,56.21,8,,1.3,South,Cash
+1150,2024-01-25 20:00:00,Keyboard,Peripherals,160.02,8,23.0,3.4,North,PayPal
+1151,2024-01-26 00:00:00,Tablet,Electronics,$31.89,11,20.0,4.3,South,Credit Card
+1152,2024-01-26 04:00:00,Tablet,Electronics,73.95,12,52.0,4.4,North,PayPal
+1153,2024-01-26 08:00:00,Laptop,Peripherals,113.78,1,35.0,2.9,South,Credit Card
+1154,2024-01-26 12:00:00,Tablet,Electronics,20.22,10,28.0,4.1,South,PayPal
+1155,2024-01-26 16:00:00,Charger,Electronics,53.52,2,37.0,4.8,North,PayPal
+1156,2024-01-26 20:00:00,Phone,Accessories,28.04,8,22.0,2.1,South,PayPal
+1157,2024-01-27 00:00:00,Monitor,Peripherals,272.09,1,36.0,2.6,West,Credit Card
+1158,2024-01-27 04:00:00,Phone,Peripherals,260.46,12,39.0,4.7,Central,PayPal
+1159,2024-01-27 08:00:00,Laptop,Peripherals,20.24,8,36.0,2.4,East,Cash
+1160,2024-01-27 12:00:00,Headphones,Peripherals,$80.31,8,64.0,4.7,South,Cash
+1161,2024-01-27 16:00:00,Monitor,Accessories,158.79,2,33.0,4.9,South,Cash
+1162,2024-01-27 20:00:00,Laptop,Accessories,127.53,4,41.0,3.6,East,Credit Card
+1163,2024-01-28 00:00:00,Keyboard,Electronics,59.24,6,58.0,4.3,South,Credit Card
+1164,2024-01-28 04:00:00,Headphones,Electronics,$201.65,12,21.0,,East,Cash
+1165,2024-01-28 08:00:00,Phone,Electronics,22.1,11,32.0,3.8,North,Cash
+1166,2024-01-28 12:00:00,Laptop,Electronics,40.32,9,42.0,2.2,West,Cash
+1167,2024-01-28 16:00:00,Keyboard,Accessories,22.7,8,61.0,1.2,West,Bank Transfer
+1168,2024-01-28 20:00:00,Monitor,Peripherals,119.4,12,52.0,2.4,Central,Cash
+1169,2024-01-29 00:00:00,Monitor,Accessories,,8,31.0,3.7,South,PayPal
+1170,2024-01-29 04:00:00,Case,Electronics,46.01,7,66.0,,Central,Bank Transfer
+1171,2024-01-29 08:00:00,Keyboard,Accessories,101.26,14,36.0,1.0,North,Bank Transfer
+1172,2024-01-29 12:00:00,Charger,Peripherals,109.75,13,55.0,1.6,West,Credit Card
+1173,2024-01-29 16:00:00,Tablet,Peripherals,22.04,9,53.0,3.9,North,PayPal
+1174,2024-01-29 20:00:00,Headphones,Accessories,157.06,2,24.0,4.9,North,Credit Card
+1175,2024-01-30 00:00:00,Keyboard,Accessories,86.12,3,47.0,4.9,South,Credit Card
+1176,2024-01-30 04:00:00,Case,Accessories,18.51,10,36.0,3.0,North,PayPal
+1177,2024-01-30 08:00:00,Tablet,Electronics,14.47,8,66.0,4.5,West,Credit Card
+1178,2024-01-30 12:00:00,Tablet,Accessories,53.74,14,42.0,3.9,Central,PayPal
+1179,2024-01-30 16:00:00,Laptop,Accessories,127.75,6,33.0,3.0,West,PayPal
+1180,2024-01-30 20:00:00,Tablet,Accessories,131.07,10,64.0,3.3,South,Credit Card
+1181,2024-01-31 00:00:00,Charger,Peripherals,77.96,9,57.0,1.5,West,Cash
+1182,2024-01-31 04:00:00,Monitor,Peripherals,57.32,10,68.0,4.8,East,Credit Card
+1183,2024-01-31 08:00:00,Case,Electronics,91.08,4,25.0,2.4,Central,Bank Transfer
+1184,2024-01-31 12:00:00,Tablet,Electronics,23.21,8,35.0,2.8,East,Credit Card
+1185,2024-01-31 16:00:00,Laptop,Peripherals,295.0,10,45.0,3.7,East,PayPal
+1186,2024-01-31 20:00:00,Charger,Peripherals,291.18,3,33.0,2.3,South,Bank Transfer
+1187,2024-02-01 00:00:00,Phone,Peripherals,83.83,3,69.0,2.0,North,PayPal
+1188,2024-02-01 04:00:00,Monitor,Accessories,66.51,8,36.0,3.5,East,Cash
+1189,2024-02-01 08:00:00,Monitor,Accessories,36.18,5,59.0,1.1,West,Cash
+1190,2024-02-01 12:00:00,Case,Peripherals,92.64,3,34.0,,North,Bank Transfer
+1191,2024-02-01 16:00:00,Monitor,Accessories,27.35,10,62.0,3.1,West,Cash
+1192,2024-02-01 20:00:00,Tablet,Accessories,5.91,11,30.0,3.4,West,Cash
+1193,2024-02-02 00:00:00,Laptop,Electronics,3.62,1,24.0,3.5,North,Credit Card
+1194,2024-02-02 04:00:00,Monitor,Peripherals,24.54,3,44.0,3.1,North,Credit Card
+1195,2024-02-02 08:00:00,Monitor,,63.84,12,27.0,3.3,,Cash
+1196,2024-02-02 12:00:00,Phone,Accessories,76.09,9,51.0,3.7,South,Cash
+1197,2024-02-02 16:00:00,Phone,Peripherals,33.56,5,53.0,4.0,,Credit Card
+1198,2024-02-02 20:00:00,Headphones,Electronics,62.92,12,42.0,3.9,Central,Cash
+1199,2024-02-03 00:00:00,Charger,Electronics,41.5,10,23.0,4.5,South,Cash
+1200,2024-02-03 04:00:00,Tablet,Electronics,20.1,2,41.0,,North,PayPal
+1201,2024-02-03 08:00:00,Monitor,Peripherals,51.74,7,35.0,2.6,West,Cash
+1202,2024-02-03 12:00:00,Keyboard,Peripherals,123.1,2,40.0,4.8,Central,Bank Transfer
+1203,2024-02-03 16:00:00,Monitor,Peripherals,21.03,4,,2.6,West,PayPal
+1204,2024-02-03 20:00:00,Laptop,Peripherals,21.04,12,46.0,1.5,South,Bank Transfer
+1205,2024-02-04 00:00:00,Headphones,,11785.3,7,42.0,3.1,West,Cash
+1206,2024-02-04 04:00:00,Charger,Electronics,7.87,4,34.0,1.4,South,Credit Card
+1207,2024-02-04 08:00:00,Keyboard,Accessories,33.78,7,63.0,1.8,North,PayPal
+1208,2024-02-04 12:00:00,Headphones,Electronics,,7,41.0,5.0,South,Credit Card
+1209,2024-02-04 16:00:00,Case,Peripherals,64.97,1,28.0,3.2,South,PayPal
+1210,2024-02-04 20:00:00,Charger,Electronics,46.1,6,43.0,2.1,Central,Credit Card
+1211,2024-02-05 00:00:00,Monitor,Peripherals,62.12,9,68.0,5.0,West,PayPal
+1212,2024-02-05 04:00:00,Monitor,Peripherals,33.48,2,51.0,4.9,Central,PayPal
+1213,2024-02-05 08:00:00,Charger,Electronics,7.78,14,45.0,2.8,East,Bank Transfer
+1214,2024-02-05 12:00:00,Monitor,Peripherals,119.55,3,,2.0,South,Credit Card
+1215,2024-02-05 16:00:00,Tablet,Accessories,159.35,10,28.0,4.4,East,Bank Transfer
+1216,2024-02-05 20:00:00,Charger,Peripherals,26.36,5,55.0,3.9,Central,Bank Transfer
+1217,2024-02-06 00:00:00,Headphones,Accessories,46.95,9,31.0,3.7,West,Credit Card
+1218,2024-02-06 04:00:00,Charger,Accessories,43.08,4,68.0,,Central,PayPal
+1219,2024-02-06 08:00:00,Keyboard,Peripherals,77.58,1,43.0,,West,Bank Transfer
+1220,2024-02-06 12:00:00,Monitor,Electronics,295.86,4,65.0,2.1,West,Credit Card
+1221,2024-02-06 16:00:00,Tablet,Accessories,174.13,6,38.0,3.8,North,PayPal
+1222,2024-02-06 20:00:00,Tablet,Electronics,37.45,5,56.0,2.2,South,Bank Transfer
+1223,2024-02-07 00:00:00,Case,Accessories,93.92,14,47.0,4.0,Central,Bank Transfer
+1224,2024-02-07 04:00:00,Headphones,Peripherals,191.4,13,25.0,3.5,West,Bank Transfer
+1225,2024-02-07 08:00:00,Phone,Peripherals,82.13,1,68.0,1.3,Central,PayPal
+1226,2024-02-07 12:00:00,Phone,Accessories,54.34,4,37.0,3.1,Central,Bank Transfer
+1227,2024-02-07 16:00:00,Charger,Peripherals,85.29,6,65.0,2.4,West,PayPal
+1228,2024-02-07 20:00:00,Case,Accessories,27.02,13,49.0,2.3,East,Cash
+1229,2024-02-08 00:00:00,Laptop,,31.27,10,39.0,3.4,South,Bank Transfer
+1230,2024-02-08 04:00:00,Charger,Electronics,18.84,10,24.0,2.3,South,Cash
+1231,2024-02-08 08:00:00,Case,Peripherals,74.22,14,26.0,4.1,North,Credit Card
+1232,2024-02-08 12:00:00,Headphones,Electronics,47.88,4,62.0,1.3,North,Bank Transfer
+1233,2024-02-08 16:00:00,Headphones,Peripherals,23.97,14,18.0,3.6,North,Credit Card
+1234,2024-02-08 20:00:00,Headphones,Electronics,46.33,9,46.0,4.2,South,Credit Card
+1235,2024-02-09 00:00:00,Headphones,,87.36,5,25.0,,East,Credit Card
+1236,2024-02-09 04:00:00,Headphones,Electronics,370.45,8,21.0,3.0,South,Cash
+1237,2024-02-09 08:00:00,Case,Accessories,150.22,9,52.0,4.8,South,PayPal
+1238,2024-02-09 12:00:00,Case,Accessories,5.56,10,20.0,2.2,South,Cash
+1239,2024-02-09 16:00:00,Tablet,Electronics,69.36,5,62.0,1.1,South,Cash
+1240,2024-02-09 20:00:00,Keyboard,Peripherals,228.0,6,57.0,2.7,East,Credit Card
+1241,2024-02-10 00:00:00,Phone,Electronics,14.33,1,24.0,1.1,North,Bank Transfer
+1242,2024-02-10 04:00:00,Monitor,Peripherals,94.78,11,44.0,4.8,Central,PayPal
+1243,2024-02-10 08:00:00,Headphones,Accessories,,12,18.0,1.8,North,Credit Card
+1244,2024-02-10 12:00:00,Laptop,Peripherals,172.48,7,44.0,4.2,North,PayPal
+1245,2024-02-10 16:00:00,Monitor,Accessories,81.8,4,33.0,4.1,Central,Cash
+1246,2024-02-10 20:00:00,Case,Peripherals,22.56,11,55.0,1.9,South,PayPal
+1247,2024-02-11 00:00:00,Laptop,Peripherals,44.66,2,24.0,3.5,East,PayPal
+1248,2024-02-11 04:00:00,Laptop,Peripherals,47.38,5,61.0,1.2,East,Bank Transfer
+1249,2024-02-11 08:00:00,Laptop,Electronics,48.27,12,40.0,2.9,North,Credit Card
+1250,2024-02-11 12:00:00,Tablet,,167.21,3,58.0,1.1,Central,PayPal
+1251,2024-02-11 16:00:00,Case,Accessories,23.51,6,28.0,,West,PayPal
+1252,2024-02-11 20:00:00,Laptop,,148.87,8,59.0,4.9,South,Cash
+1253,2024-02-12 00:00:00,Headphones,Electronics,40.36,7,50.0,1.9,North,Cash
+1254,2024-02-12 04:00:00,Charger,Accessories,68.27,3,67.0,1.8,East,PayPal
+1255,2024-02-12 08:00:00,Laptop,Electronics,58.7,8,53.0,4.0,Central,Credit Card
+1256,2024-02-12 12:00:00,Tablet,Peripherals,53.42,2,54.0,2.0,Central,PayPal
+1257,2024-02-12 16:00:00,Monitor,Accessories,53.86,10,58.0,4.6,North,PayPal
+1258,2024-02-12 20:00:00,Case,Accessories,234.48,9,34.0,3.3,West,Bank Transfer
+1259,2024-02-13 00:00:00,Keyboard,Electronics,126.78,4,52.0,2.4,East,Credit Card
+1260,2024-02-13 04:00:00,Tablet,Accessories,37.99,1,65.0,4.3,North,Bank Transfer
+1261,2024-02-13 08:00:00,Laptop,Accessories,265.81,8,22.0,,West,Credit Card
+1262,2024-02-13 12:00:00,Case,Peripherals,71.86,7,65.0,4.6,Central,Credit Card
+1263,2024-02-13 16:00:00,Charger,Accessories,78.07,11,49.0,4.7,South,Credit Card
+1264,2024-02-13 20:00:00,Laptop,Peripherals,23.63,13,20.0,1.7,East,Bank Transfer
+1265,2024-02-14 00:00:00,Tablet,Electronics,33.2,5,69.0,,East,Bank Transfer
+1266,2024-02-14 04:00:00,Phone,Accessories,27.43,10,64.0,4.9,West,Bank Transfer
+1267,2024-02-14 08:00:00,Headphones,Peripherals,59.51,13,52.0,4.6,North,Cash
+1268,2024-02-14 12:00:00,Keyboard,Electronics,103.42,5,69.0,1.2,Central,Bank Transfer
+1269,2024-02-14 16:00:00,Monitor,Accessories,78.83,7,31.0,4.3,West,Cash
+1270,2024-02-14 20:00:00,Tablet,Electronics,267.21,5,65.0,2.8,South,Cash
+1271,2024-02-15 00:00:00,Case,Accessories,22.47,8,48.0,2.0,South,Cash
+1272,2024-02-15 04:00:00,Keyboard,Electronics,61.24,11,48.0,4.5,,PayPal
+1273,2024-02-15 08:00:00,Keyboard,Electronics,15.14,13,34.0,1.8,West,PayPal
+1274,2024-02-15 12:00:00,Keyboard,Peripherals,,6,41.0,4.8,Central,PayPal
+1275,2024-02-15 16:00:00,Laptop,Electronics,193.36,13,69.0,1.8,East,Cash
+1276,2024-02-15 20:00:00,,Accessories,34.36,5,40.0,3.5,North,Cash
+1277,2024-02-16 00:00:00,Laptop,Accessories,24.45,9,35.0,1.9,East,Credit Card
+1278,2024-02-16 04:00:00,Case,Peripherals,6.49,11,67.0,3.2,Central,Cash
+1279,2024-02-16 08:00:00,Laptop,Accessories,24.21,2,31.0,3.7,East,PayPal
+1280,2024-02-16 12:00:00,Phone,Accessories,44.47,1,67.0,,West,Cash
+1281,2024-02-16 16:00:00,Headphones,Accessories,14.05,8,32.0,3.1,South,Cash
+1282,2024-02-16 20:00:00,Headphones,Electronics,41.98,12,32.0,2.9,Central,Credit Card
+1283,2024-02-17 00:00:00,Case,Electronics,194.54,3,23.0,1.3,Central,Cash
+1284,2024-02-17 04:00:00,Monitor,Accessories,26.92,14,44.0,4.3,East,Bank Transfer
+1285,2024-02-17 08:00:00,Phone,,21.26,11,32.0,2.3,West,Credit Card
+1286,2024-02-17 12:00:00,Tablet,Electronics,17.74,12,67.0,3.3,East,Cash
+1287,2024-02-17 16:00:00,Laptop,Peripherals,17.43,12,53.0,3.1,East,Cash
+1288,2024-02-17 20:00:00,Charger,Accessories,93.28,12,25.0,3.1,Central,Credit Card
+1289,2024-02-18 00:00:00,Laptop,Accessories,57.32,7,32.0,1.4,East,Cash
+1290,2024-02-18 04:00:00,Keyboard,Electronics,142.15,10,20.0,2.7,South,PayPal
+1291,2024-02-18 08:00:00,Laptop,Accessories,,13,64.0,2.8,East,Bank Transfer
+1292,2024-02-18 12:00:00,Tablet,Electronics,,11,30.0,3.9,South,Bank Transfer
+1293,2024-02-18 16:00:00,Laptop,Accessories,79.84,8,58.0,4.4,Central,PayPal
+1294,2024-02-18 20:00:00,Phone,Accessories,17.84,13,51.0,3.2,West,Cash
+1295,2024-02-19 00:00:00,Phone,Electronics,120.17,13,41.0,1.3,South,Cash
+1296,2024-02-19 04:00:00,Headphones,Electronics,41.6,6,,1.9,West,Bank Transfer
+1297,2024-02-19 08:00:00,Case,Electronics,56.11,12,49.0,1.7,West,Cash
+1298,2024-02-19 12:00:00,Monitor,Accessories,15.13,10,49.0,1.5,South,Bank Transfer
+1299,2024-02-19 16:00:00,Charger,Accessories,35.64,14,47.0,2.5,Central,Bank Transfer
+1300,2024-02-19 20:00:00,Keyboard,Peripherals,59.72,9,69.0,1.9,North,PayPal
+1301,2024-02-20 00:00:00,Laptop,Electronics,211.89,7,66.0,1.9,West,Bank Transfer
+1302,2024-02-20 04:00:00,Laptop,Accessories,24.67,10,30.0,1.2,West,Cash
+1303,2024-02-20 08:00:00,Tablet,Accessories,31.48,5,18.0,1.1,Central,Cash
+1304,2024-02-20 12:00:00,Case,Electronics,140.37,8,51.0,1.4,Central,Credit Card
+1305,2024-02-20 16:00:00,Phone,Peripherals,23.12,2,32.0,1.7,East,Cash
+1306,2024-02-20 20:00:00,Charger,Electronics,171.12,7,61.0,2.7,Central,Credit Card
+1307,2024-02-21 00:00:00,,Peripherals,54.1,4,31.0,3.0,,Bank Transfer
+1308,2024-02-21 04:00:00,Phone,Accessories,73.93,9,46.0,1.6,South,Cash
+1309,2024-02-21 08:00:00,Keyboard,Peripherals,78.85,12,51.0,2.7,North,PayPal
+1310,2024-02-21 12:00:00,Case,Accessories,29.48,1,35.0,2.4,East,PayPal
+1311,2024-02-21 16:00:00,Keyboard,Electronics,,7,24.0,1.7,South,PayPal
+1312,2024-02-21 20:00:00,Monitor,Electronics,25.22,6,46.0,1.0,North,Bank Transfer
+1313,2024-02-22 00:00:00,Headphones,Electronics,33.05,8,48.0,2.9,North,Bank Transfer
+1314,2024-02-22 04:00:00,Monitor,Peripherals,95.46,5,42.0,3.7,North,Credit Card
+1315,2024-02-22 08:00:00,Tablet,Accessories,13266.37,1,55.0,,South,PayPal
+1316,2024-02-22 12:00:00,Keyboard,Electronics,50.65,1,31.0,1.5,East,Credit Card
+1317,2024-02-22 16:00:00,Tablet,Electronics,15.51,9,25.0,4.5,East,Credit Card
+1318,2024-02-22 20:00:00,Laptop,Accessories,19.9,10,44.0,2.1,North,Cash
+1319,2024-02-23 00:00:00,Monitor,Electronics,72.0,6,19.0,1.9,South,Cash
+1320,2024-02-23 04:00:00,Case,Accessories,113.54,10,34.0,4.4,North,PayPal
+1321,2024-02-23 08:00:00,Keyboard,Accessories,18.0,5,54.0,4.3,Central,Bank Transfer
+1322,2024-02-23 12:00:00,Charger,Accessories,23.57,1,31.0,2.8,East,Cash
+1323,2024-02-23 16:00:00,Headphones,Accessories,62.44,6,42.0,3.0,West,Bank Transfer
+1324,2024-02-23 20:00:00,Phone,Accessories,61.12,6,47.0,1.9,North,Credit Card
+1325,2024-02-24 00:00:00,Case,Peripherals,10.76,3,46.0,1.3,Central,Credit Card
+1326,2024-02-24 04:00:00,Case,Electronics,64.17,13,37.0,3.3,East,Credit Card
+1327,2024-02-24 08:00:00,Tablet,Peripherals,30.01,8,38.0,1.4,South,Credit Card
+1328,2024-02-24 12:00:00,Monitor,Electronics,281.76,14,39.0,2.8,East,PayPal
+1329,2024-02-24 16:00:00,Keyboard,Peripherals,70.05,1,52.0,4.8,South,Credit Card
+1330,2024-02-24 20:00:00,Keyboard,Accessories,83.22,1,54.0,4.8,South,Cash
+1331,2024-02-25 00:00:00,Laptop,Electronics,85.4,6,33.0,2.0,North,Credit Card
+1332,2024-02-25 04:00:00,Laptop,Electronics,16.22,10,67.0,3.5,North,Bank Transfer
+1333,2024-02-25 08:00:00,Headphones,Peripherals,381.41,13,66.0,2.9,East,Cash
+1334,2024-02-25 12:00:00,Tablet,Peripherals,10.77,1,60.0,4.5,Central,Bank Transfer
+1335,2024-02-25 16:00:00,Case,Electronics,120.99,6,34.0,2.1,East,Bank Transfer
+1336,2024-02-25 20:00:00,Keyboard,Peripherals,101.36,1,33.0,1.0,West,PayPal
+1337,2024-02-26 00:00:00,Charger,Peripherals,6595.77,14,19.0,1.7,South,PayPal
+1338,2024-02-26 04:00:00,Tablet,Peripherals,106.32,13,,,South,Bank Transfer
+1339,2024-02-26 08:00:00,Headphones,Accessories,39.74,6,38.0,2.3,North,Bank Transfer
+1340,2024-02-26 12:00:00,Headphones,Accessories,27.79,3,56.0,4.2,Central,Credit Card
+1341,2024-02-26 16:00:00,Tablet,Peripherals,87.32,14,51.0,3.7,North,Cash
+1342,2024-02-26 20:00:00,Headphones,Peripherals,19.95,14,47.0,2.2,West,Credit Card
+1343,2024-02-27 00:00:00,Tablet,Accessories,43.63,8,23.0,2.8,East,PayPal
+1344,2024-02-27 04:00:00,Phone,Accessories,30.14,13,34.0,1.4,East,PayPal
+1345,2024-02-27 08:00:00,Tablet,Electronics,39.02,6,56.0,4.6,Central,Credit Card
+1346,2024-02-27 12:00:00,,Electronics,84.16,13,42.0,4.7,North,Cash
+1347,2024-02-27 16:00:00,Tablet,Accessories,30.13,11,22.0,4.9,North,Bank Transfer
+1348,2024-02-27 20:00:00,Headphones,Peripherals,45.05,13,22.0,4.5,West,Credit Card
+1349,2024-02-28 00:00:00,Keyboard,Peripherals,33.01,1,37.0,1.7,East,PayPal
+1350,2024-02-28 04:00:00,Monitor,Peripherals,231.37,5,33.0,1.2,North,Cash
+1351,2024-02-28 08:00:00,Headphones,Peripherals,76.91,8,68.0,3.3,Central,PayPal
+1352,2024-02-28 12:00:00,Laptop,Electronics,68.04,3,58.0,4.7,East,Cash
+1353,2024-02-28 16:00:00,Laptop,Accessories,108.14,12,54.0,1.7,West,Cash
+1354,2024-02-28 20:00:00,Keyboard,Peripherals,30.14,6,57.0,,Central,Cash
+1355,2024-02-29 00:00:00,Keyboard,Electronics,128.93,5,26.0,4.2,South,Credit Card
+1356,2024-02-29 04:00:00,Monitor,Peripherals,77.18,6,22.0,1.3,West,Credit Card
+1357,2024-02-29 08:00:00,Phone,Accessories,11.46,10,59.0,2.7,Central,Credit Card
+1358,2024-02-29 12:00:00,Keyboard,Electronics,13.09,1,19.0,3.7,North,Cash
+1359,2024-02-29 16:00:00,Laptop,Accessories,30.81,7,26.0,1.9,South,Cash
+1360,2024-02-29 20:00:00,Tablet,Accessories,14.57,9,60.0,1.3,West,PayPal
+1361,2024-03-01 00:00:00,Headphones,Electronics,43.02,2,53.0,4.1,North,Bank Transfer
+1362,2024-03-01 04:00:00,Laptop,Electronics,19.81,10,39.0,3.5,South,Credit Card
+1363,2024-03-01 08:00:00,Laptop,Electronics,49.52,5,39.0,5.0,East,Cash
+1364,2024-03-01 12:00:00,Phone,Electronics,,10,39.0,2.4,North,PayPal
+1365,2024-03-01 16:00:00,Monitor,Electronics,51.97,4,51.0,1.2,Central,PayPal
+1366,2024-03-01 20:00:00,Monitor,Electronics,40.33,6,46.0,,West,PayPal
+1367,2024-03-02 00:00:00,Case,Electronics,80.5,6,55.0,3.1,South,Credit Card
+1368,2024-03-02 04:00:00,Phone,Peripherals,27.21,11,63.0,1.9,North,Credit Card
+1369,2024-03-02 08:00:00,Tablet,Accessories,126.9,2,50.0,4.1,East,Bank Transfer
+1370,2024-03-02 12:00:00,Monitor,Electronics,89.59,2,35.0,1.8,West,PayPal
+1371,2024-03-02 16:00:00,Headphones,Peripherals,56.76,4,24.0,2.0,West,Credit Card
+1372,2024-03-02 20:00:00,Keyboard,Peripherals,63.71,1,18.0,1.4,North,PayPal
+1373,2024-03-03 00:00:00,Phone,Peripherals,420.63,9,50.0,2.6,East,Cash
+1374,2024-03-03 04:00:00,Keyboard,Accessories,140.09,14,18.0,2.7,South,PayPal
+1375,2024-03-03 08:00:00,Laptop,Electronics,492.52,14,41.0,3.1,North,Bank Transfer
+1376,2024-03-03 12:00:00,Headphones,Peripherals,92.95,13,21.0,3.8,South,Credit Card
+1377,2024-03-03 16:00:00,Headphones,Accessories,12.53,7,21.0,4.6,West,Cash
+1378,2024-03-03 20:00:00,Laptop,Accessories,42.01,12,35.0,1.6,South,Credit Card
+1379,2024-03-04 00:00:00,Phone,Accessories,9.97,7,44.0,1.2,East,Cash
+1380,2024-03-04 04:00:00,Laptop,Peripherals,92.6,3,60.0,1.1,Central,PayPal
+1381,2024-03-04 08:00:00,Keyboard,Electronics,115.05,11,49.0,1.6,East,PayPal
+1382,2024-03-04 12:00:00,Case,Peripherals,22.51,12,50.0,3.6,South,Bank Transfer
+1383,2024-03-04 16:00:00,Headphones,Peripherals,28.34,3,45.0,3.9,North,Bank Transfer
+1384,2024-03-04 20:00:00,Charger,Electronics,63.35,1,59.0,4.1,West,Cash
+1385,2024-03-05 00:00:00,Charger,Electronics,16.48,3,58.0,2.0,,Bank Transfer
+1386,2024-03-05 04:00:00,Keyboard,Electronics,15.28,3,53.0,,North,Bank Transfer
+1387,2024-03-05 08:00:00,Tablet,Accessories,188.41,4,23.0,2.9,,Bank Transfer
+1388,2024-03-05 12:00:00,Monitor,Electronics,61.23,4,33.0,1.3,East,Bank Transfer
+1389,2024-03-05 16:00:00,Laptop,Peripherals,31.25,3,51.0,3.4,South,PayPal
+1390,2024-03-05 20:00:00,Laptop,Electronics,10.05,10,40.0,4.9,East,Bank Transfer
+1391,2024-03-06 00:00:00,Tablet,Peripherals,128.04,12,67.0,2.4,South,PayPal
+1392,2024-03-06 04:00:00,Tablet,Accessories,27.54,8,59.0,4.0,East,PayPal
+1393,2024-03-06 08:00:00,Keyboard,Peripherals,350.96,8,41.0,3.0,North,Credit Card
+1394,2024-03-06 12:00:00,Keyboard,Peripherals,128.94,13,66.0,1.5,West,PayPal
+1395,2024-03-06 16:00:00,Tablet,Electronics,24.33,13,30.0,,South,PayPal
+1396,2024-03-06 20:00:00,Headphones,Electronics,26.7,1,35.0,2.2,Central,Bank Transfer
+1397,2024-03-07 00:00:00,Keyboard,,305.47,7,30.0,1.1,Central,PayPal
+1398,2024-03-07 04:00:00,Case,Electronics,50.19,11,66.0,,North,Cash
+1399,2024-03-07 08:00:00,Keyboard,Accessories,,2,54.0,4.4,East,Bank Transfer
+1400,2024-03-07 12:00:00,Laptop,Accessories,56.13,1,60.0,2.4,East,Bank Transfer
+1401,2024-03-07 16:00:00,Keyboard,Electronics,32.53,3,56.0,2.6,North,Bank Transfer
+1402,2024-03-07 20:00:00,,Accessories,7711.12,4,59.0,4.6,Central,Credit Card
+1403,2024-03-08 00:00:00,Tablet,Electronics,50.61,13,34.0,4.3,,Bank Transfer
+1404,2024-03-08 04:00:00,Laptop,Peripherals,131.04,6,32.0,3.9,East,PayPal
+1405,2024-03-08 08:00:00,Keyboard,,37.02,10,35.0,2.0,South,Cash
+1406,2024-03-08 12:00:00,Headphones,Accessories,22.54,14,40.0,4.6,,Bank Transfer
+1407,2024-03-08 16:00:00,Case,Electronics,38.51,5,68.0,1.6,South,Bank Transfer
+1408,2024-03-08 20:00:00,Keyboard,Electronics,38.28,14,47.0,3.5,Central,Cash
+1409,2024-03-09 00:00:00,Headphones,Accessories,50.52,4,51.0,1.1,South,Bank Transfer
+1410,2024-03-09 04:00:00,Case,Peripherals,102.98,8,21.0,3.6,West,Credit Card
+1411,2024-03-09 08:00:00,Tablet,Accessories,97.51,11,20.0,2.1,South,PayPal
+1412,2024-03-09 12:00:00,Keyboard,Peripherals,181.21,12,24.0,2.8,South,Cash
+1413,2024-03-09 16:00:00,Case,Electronics,24.25,14,35.0,2.4,South,Cash
+1414,2024-03-09 20:00:00,Laptop,Peripherals,80.54,4,59.0,,South,Credit Card
+1415,2024-03-10 00:00:00,Tablet,Accessories,112.99,13,24.0,3.5,North,PayPal
+1416,2024-03-10 04:00:00,Laptop,Electronics,27.82,10,57.0,4.5,Central,Credit Card
+1417,2024-03-10 08:00:00,Charger,Accessories,44.36,12,23.0,4.8,West,PayPal
+1418,2024-03-10 12:00:00,Phone,Accessories,9.49,13,39.0,1.8,Central,Credit Card
+1419,2024-03-10 16:00:00,Keyboard,Peripherals,135.21,2,18.0,,North,Bank Transfer
+1420,2024-03-10 20:00:00,Case,Accessories,44.01,3,21.0,3.7,North,Credit Card
+1421,2024-03-11 00:00:00,Phone,Peripherals,14713.96,6,63.0,2.4,North,Cash
+1422,2024-03-11 04:00:00,Phone,Electronics,67.09,8,66.0,1.1,North,Cash
+1423,2024-03-11 08:00:00,Case,Peripherals,,8,69.0,3.8,South,Cash
+1424,2024-03-11 12:00:00,Tablet,Electronics,11.1,11,67.0,4.8,Central,Credit Card
+1425,2024-03-11 16:00:00,Keyboard,Peripherals,13.26,9,60.0,3.5,East,Cash
+1426,2024-03-11 20:00:00,Charger,Accessories,4.08,7,46.0,2.7,West,Cash
+1427,2024-03-12 00:00:00,Laptop,Peripherals,31.11,13,38.0,3.1,North,Bank Transfer
+1428,2024-03-12 04:00:00,Headphones,Peripherals,532.85,2,43.0,,Central,Bank Transfer
+1429,2024-03-12 08:00:00,Laptop,Electronics,15.06,8,31.0,,North,PayPal
+1430,2024-03-12 12:00:00,Headphones,Accessories,3.93,7,26.0,4.0,North,PayPal
+1431,2024-03-12 16:00:00,Laptop,Peripherals,142.97,8,64.0,1.6,North,PayPal
+1432,2024-03-12 20:00:00,Case,Accessories,580.4,12,29.0,4.5,North,Credit Card
+1433,2024-03-13 00:00:00,Charger,Peripherals,73.55,3,59.0,,North,PayPal
+1434,2024-03-13 04:00:00,Keyboard,Peripherals,72.87,7,68.0,4.9,West,Credit Card
+1435,2024-03-13 08:00:00,Headphones,Accessories,40.05,10,68.0,2.5,Central,Credit Card
+1436,2024-03-13 12:00:00,Keyboard,Peripherals,9.08,13,23.0,1.7,North,PayPal
+1437,2024-03-13 16:00:00,,Accessories,12.8,9,37.0,2.4,North,PayPal
+1438,2024-03-13 20:00:00,Keyboard,Peripherals,39.78,3,41.0,2.8,North,Credit Card
+1439,2024-03-14 00:00:00,Monitor,Electronics,32.84,14,44.0,1.3,North,Bank Transfer
+1440,2024-03-14 04:00:00,Tablet,Accessories,48.66,10,55.0,3.3,South,Cash
+1441,2024-03-14 08:00:00,Laptop,Peripherals,125.13,6,25.0,3.4,South,Cash
+1442,2024-03-14 12:00:00,Keyboard,Peripherals,30.51,2,18.0,4.0,East,Cash
+1443,2024-03-14 16:00:00,Laptop,Electronics,127.7,2,66.0,1.1,North,Bank Transfer
+1444,2024-03-14 20:00:00,Keyboard,Accessories,30.71,5,66.0,3.2,East,Credit Card
+1445,2024-03-15 00:00:00,Headphones,Peripherals,154.2,5,41.0,,West,PayPal
+1446,2024-03-15 04:00:00,Tablet,Electronics,59.52,13,64.0,3.8,East,Credit Card
+1447,2024-03-15 08:00:00,Tablet,Peripherals,35.31,7,24.0,1.2,Central,Credit Card
+1448,2024-03-15 12:00:00,Case,Accessories,58.52,12,36.0,4.6,South,PayPal
+1449,2024-03-15 16:00:00,Monitor,Peripherals,40.71,2,39.0,3.8,South,Bank Transfer
+1450,2024-03-15 20:00:00,Case,Peripherals,61.14,11,52.0,3.0,North,Cash
+1451,2024-03-16 00:00:00,Case,Peripherals,116.53,14,47.0,2.8,North,Cash
+1452,2024-03-16 04:00:00,Case,Peripherals,50.04,13,46.0,1.5,West,Credit Card
+1453,2024-03-16 08:00:00,Case,Electronics,37.73,7,39.0,2.2,West,Bank Transfer
+1454,2024-03-16 12:00:00,Case,Electronics,17.75,5,28.0,4.5,Central,Cash
+1455,2024-03-16 16:00:00,Charger,Accessories,97.43,14,37.0,4.6,North,Bank Transfer
+1456,2024-03-16 20:00:00,Tablet,,77.34,6,46.0,1.0,North,PayPal
+1457,2024-03-17 00:00:00,Case,Electronics,16.74,8,68.0,3.4,West,Credit Card
+1458,2024-03-17 04:00:00,Keyboard,Accessories,,10,58.0,3.9,West,Credit Card
+1459,2024-03-17 08:00:00,Tablet,Electronics,16.47,13,59.0,3.5,West,Bank Transfer
+1460,2024-03-17 12:00:00,Tablet,Electronics,152.81,14,51.0,1.3,South,Cash
+1461,2024-03-17 16:00:00,Phone,Accessories,108.62,12,,1.9,East,Bank Transfer
+1462,2024-03-17 20:00:00,Charger,Accessories,83.07,4,48.0,2.0,East,PayPal
+1463,2024-03-18 00:00:00,Case,Accessories,37.45,13,47.0,4.3,North,Cash
+1464,2024-03-18 04:00:00,Laptop,Peripherals,97.1,7,65.0,2.9,South,Cash
+1465,2024-03-18 08:00:00,Headphones,Peripherals,160.19,6,35.0,2.9,West,Bank Transfer
+1466,2024-03-18 12:00:00,Monitor,Accessories,98.73,10,34.0,4.7,North,PayPal
+1467,2024-03-18 16:00:00,Keyboard,Accessories,27.93,2,55.0,3.5,South,Cash
+1468,2024-03-18 20:00:00,Laptop,Accessories,71.34,8,31.0,4.6,Central,Credit Card
+1469,2024-03-19 00:00:00,Charger,Peripherals,169.36,10,40.0,2.8,South,PayPal
+1470,2024-03-19 04:00:00,Headphones,Peripherals,492.3,9,42.0,1.6,,Cash
+1471,2024-03-19 08:00:00,Charger,Electronics,44.47,5,32.0,4.7,East,Bank Transfer
+1472,2024-03-19 12:00:00,Keyboard,Electronics,128.75,10,63.0,2.8,West,Cash
+1473,2024-03-19 16:00:00,Tablet,Accessories,169.78,4,39.0,1.7,Central,Credit Card
+1474,2024-03-19 20:00:00,Headphones,Peripherals,24.23,6,20.0,2.2,South,PayPal
+1475,2024-03-20 00:00:00,tablet,Peripherals,324.43,8,36.0,1.2,North,Cash
+1476,2024-03-20 04:00:00,Keyboard,Peripherals,18.82,11,61.0,2.9,North,Credit Card
+1477,2024-03-20 08:00:00,Laptop,Accessories,122.61,3,51.0,4.4,West,Cash
+1478,2024-03-20 12:00:00,Keyboard,Electronics,74.09,10,52.0,4.7,North,Cash
+1479,2024-03-20 16:00:00,Laptop,Accessories,57.72,11,67.0,4.7,North,PayPal
+1480,2024-03-20 20:00:00,Headphones,,697.03,11,18.0,1.5,West,Bank Transfer
+1481,2024-03-21 00:00:00,Headphones,Electronics,40.4,1,69.0,2.5,Central,Bank Transfer
+1482,2024-03-21 04:00:00,Case,Accessories,39.75,4,38.0,1.1,East,Credit Card
+1483,2024-03-21 08:00:00,Charger,,206.74,4,46.0,4.4,East,Credit Card
+1484,2024-03-21 12:00:00,Case,Electronics,116.96,1,23.0,2.4,South,Credit Card
+1485,2024-03-21 16:00:00,Charger,Peripherals,196.78,9,54.0,3.5,Central,PayPal
+1486,2024-03-21 20:00:00,Case,Electronics,61.37,3,18.0,,South,Bank Transfer
+1487,2024-03-22 00:00:00,Tablet,Accessories,74.96,5,68.0,2.7,East,Credit Card
+1488,2024-03-22 04:00:00,Headphones,Accessories,365.38,6,18.0,2.2,,Credit Card
+1489,2024-03-22 08:00:00,Laptop,Electronics,23.67,8,44.0,4.8,North,Cash
+1490,2024-03-22 12:00:00,Charger,Peripherals,49.26,6,38.0,4.9,East,Cash
+1491,2024-03-22 16:00:00,Keyboard,Peripherals,121.3,3,33.0,2.2,Central,Credit Card
+1492,2024-03-22 20:00:00,Charger,Electronics,44.89,6,61.0,2.9,East,Cash
+1493,2024-03-23 00:00:00,Laptop,Electronics,30.87,1,57.0,4.9,Central,Cash
+1494,2024-03-23 04:00:00,Case,Accessories,,4,43.0,1.0,Central,Cash
+1495,2024-03-23 08:00:00,Charger,Electronics,207.64,6,33.0,2.7,Central,PayPal
+1496,2024-03-23 12:00:00,Monitor,Peripherals,47.43,7,45.0,1.4,South,Credit Card
+1497,2024-03-23 16:00:00,Tablet,Electronics,46.13,11,18.0,3.0,West,Credit Card
+1498,2024-03-23 20:00:00,Headphones,Accessories,28.57,13,53.0,,East,Cash
+1499,2024-03-24 00:00:00,Laptop,Accessories,40.61,11,27.0,,West,PayPal
+1500,2024-03-24 04:00:00,Headphones,Accessories,161.35,10,,1.9,North,Cash
+1501,2024-03-24 08:00:00,Monitor,Accessories,59.21,3,34.0,3.1,East,PayPal
+1502,2024-03-24 12:00:00,Charger,Accessories,24.41,9,40.0,5.0,West,Credit Card
+1503,2024-03-24 16:00:00,Charger,Electronics,70.98,12,24.0,4.2,West,Cash
+1504,2024-03-24 20:00:00,Keyboard,Electronics,156.21,12,61.0,4.4,North,Credit Card
+1505,2024-03-25 00:00:00,Monitor,Electronics,31.13,7,24.0,3.5,Central,PayPal
+1506,2024-03-25 04:00:00,Laptop,Electronics,14.46,14,,1.2,East,Bank Transfer
+1507,2024-03-25 08:00:00,Keyboard,Accessories,488.25,1,32.0,1.8,East,PayPal
+1508,2024-03-25 12:00:00,Tablet,Peripherals,13.76,2,51.0,4.7,North,Bank Transfer
+1509,2024-03-25 16:00:00,Keyboard,Electronics,38.13,1,63.0,2.5,Central,Credit Card
+1510,2024-03-25 20:00:00,Phone,Peripherals,68.86,11,62.0,1.4,East,Credit Card
+1511,2024-03-26 00:00:00,Laptop,Electronics,41.58,9,21.0,3.8,East,Cash
+1512,2024-03-26 04:00:00,Phone,Electronics,50.66,9,31.0,2.2,East,Bank Transfer
+1513,2024-03-26 08:00:00,Monitor,Peripherals,97.21,7,31.0,,Central,PayPal
+1514,2024-03-26 12:00:00,Case,Accessories,4.99,10,33.0,5.0,North,Credit Card
+1515,2024-03-26 16:00:00,Phone,Electronics,$15.38,3,24.0,4.4,East,Bank Transfer
+1516,2024-03-26 20:00:00,Tablet,Electronics,57.07,13,49.0,2.6,West,PayPal
+1517,2024-03-27 00:00:00,Keyboard,Electronics,36.44,5,36.0,4.9,Central,Bank Transfer
+1518,2024-03-27 04:00:00,Case,Peripherals,62.14,4,19.0,3.6,South,PayPal
+1519,2024-03-27 08:00:00,Keyboard,Accessories,68.56,7,27.0,4.0,North,PayPal
+1520,2024-03-27 12:00:00,Phone,Peripherals,6.58,14,67.0,1.1,West,PayPal
+1521,2024-03-27 16:00:00,Keyboard,Peripherals,195.12,9,34.0,1.5,East,PayPal
+1522,2024-03-27 20:00:00,Monitor,Accessories,33.17,12,54.0,3.5,South,Bank Transfer
+1523,2024-03-28 00:00:00,Case,Peripherals,22.98,2,29.0,4.6,North,Bank Transfer
+1524,2024-03-28 04:00:00,Monitor,Accessories,67.25,13,23.0,3.5,Central,Cash
+1525,2024-03-28 08:00:00,Phone,Electronics,$60.77,8,39.0,1.5,South,Bank Transfer
+1526,2024-03-28 12:00:00,Monitor,Accessories,180.67,9,49.0,1.5,South,Bank Transfer
+1527,2024-03-28 16:00:00,Tablet,Electronics,71.66,10,58.0,4.4,West,Cash
+1528,2024-03-28 20:00:00,Phone,Peripherals,173.84,14,37.0,1.6,North,Bank Transfer
+1529,2024-03-29 00:00:00,Phone,,21.37,10,18.0,3.1,West,PayPal
+1530,2024-03-29 04:00:00,Phone,Electronics,62.92,9,64.0,1.1,West,Credit Card
+1531,2024-03-29 08:00:00,Laptop,Peripherals,17.91,14,23.0,1.3,East,Credit Card
+1532,2024-03-29 12:00:00,Keyboard,Accessories,60.2,10,36.0,3.7,Central,Cash
+1533,2024-03-29 16:00:00,Laptop,Electronics,48.7,14,35.0,3.8,South,Bank Transfer
+1534,2024-03-29 20:00:00,Laptop,Peripherals,46.65,7,23.0,2.4,North,Bank Transfer
+1535,2024-03-30 00:00:00,Tablet,Electronics,47.06,9,62.0,,Central,Cash
+1536,2024-03-30 04:00:00,Case,Accessories,114.02,9,50.0,4.3,Central,Credit Card
+1537,2024-03-30 08:00:00,Keyboard,Accessories,10.94,14,40.0,1.9,North,PayPal
+1538,2024-03-30 12:00:00,Monitor,Peripherals,,3,40.0,,Central,Bank Transfer
+1539,2024-03-30 16:00:00,Charger,Accessories,52.43,4,43.0,4.9,East,Cash
+1540,2024-03-30 20:00:00,Phone,Electronics,16.8,2,30.0,1.6,Central,PayPal
+1541,2024-03-31 00:00:00,Monitor,Accessories,57.17,10,24.0,4.8,East,Cash
+1542,2024-03-31 04:00:00,Phone,Electronics,51.89,3,32.0,1.7,South,Cash
+1543,2024-03-31 08:00:00,Tablet,Electronics,13.41,11,61.0,3.3,South,Cash
+1544,2024-03-31 12:00:00,Phone,Accessories,12.77,11,44.0,2.5,West,Credit Card
+1545,2024-03-31 16:00:00,Laptop,,$3.96,5,43.0,,East,Credit Card
+1546,2024-03-31 20:00:00,Keyboard,Accessories,16.11,5,50.0,2.1,South,Cash
+1547,2024-04-01 00:00:00,Charger,Electronics,55.39,6,32.0,2.6,Central,Bank Transfer
+1548,2024-04-01 04:00:00,Headphones,Electronics,63.83,13,53.0,4.9,North,PayPal
+1549,2024-04-01 08:00:00,Phone,Accessories,66.81,7,62.0,3.1,North,Bank Transfer
+1550,2024-04-01 12:00:00,Monitor,Peripherals,25.08,7,44.0,,East,Credit Card
+1551,2024-04-01 16:00:00,Laptop,Peripherals,53.61,1,,2.0,West,PayPal
+1552,2024-04-01 20:00:00,Headphones,Electronics,81.23,14,19.0,3.8,Central,Cash
+1553,2024-04-02 00:00:00,Charger,Electronics,15.36,2,50.0,1.1,East,Bank Transfer
+1554,2024-04-02 04:00:00,Headphones,Peripherals,61.76,12,33.0,1.2,North,Bank Transfer
+1555,2024-04-02 08:00:00,Laptop,Accessories,105.27,9,40.0,3.4,East,Cash
+1556,2024-04-02 12:00:00,Keyboard,Electronics,33.42,10,55.0,2.4,Central,Bank Transfer
+1557,2024-04-02 16:00:00,Keyboard,Electronics,157.94,2,33.0,4.8,South,Credit Card
+1558,2024-04-02 20:00:00,Case,Peripherals,34.21,6,31.0,4.6,Central,Cash
+1559,2024-04-03 00:00:00,Keyboard,Accessories,23.1,11,46.0,3.9,South,Bank Transfer
+1560,2024-04-03 04:00:00,Case,Peripherals,95.28,11,43.0,4.3,South,Cash
+1561,2024-04-03 08:00:00,Headphones,Accessories,417.09,1,52.0,3.7,South,PayPal
+1562,2024-04-03 12:00:00,Tablet,Accessories,59.46,3,32.0,1.5,East,Cash
+1563,2024-04-03 16:00:00,Monitor,Accessories,103.02,2,20.0,4.1,North,Bank Transfer
+1564,2024-04-03 20:00:00,Monitor,,32.83,3,40.0,1.8,East,Credit Card
+1565,2024-04-04 00:00:00,Headphones,Peripherals,15.77,5,46.0,2.3,North,Cash
+1566,2024-04-04 04:00:00,Phone,Peripherals,64.47,11,51.0,4.3,Central,Cash
+1567,2024-04-04 08:00:00,Phone,Accessories,75.52,10,50.0,3.1,West,Bank Transfer
+1568,2024-04-04 12:00:00,Keyboard,Electronics,38.17,6,58.0,4.4,Central,Credit Card
+1569,2024-04-04 16:00:00,Monitor,Electronics,102.62,9,58.0,1.9,East,Credit Card
+1570,2024-04-04 20:00:00,Monitor,Peripherals,28.39,12,40.0,3.4,East,PayPal
+1571,2024-04-05 00:00:00,Case,Electronics,22.15,11,24.0,1.3,North,PayPal
+1572,2024-04-05 04:00:00,Tablet,Electronics,157.69,10,20.0,3.6,East,Bank Transfer
+1573,2024-04-05 08:00:00,Laptop,Accessories,,12,49.0,4.1,South,Credit Card
+1574,2024-04-05 12:00:00,Phone,,28.95,12,48.0,3.3,East,Credit Card
+1575,2024-04-05 16:00:00,Monitor,Accessories,304.55,13,35.0,2.1,North,PayPal
+1576,2024-04-05 20:00:00,Case,Peripherals,40.97,4,60.0,1.1,North,PayPal
+1577,2024-04-06 00:00:00,Charger,Electronics,59.43,7,24.0,1.5,South,Bank Transfer
+1578,2024-04-06 04:00:00,Case,Peripherals,50.17,6,58.0,3.5,North,Credit Card
+1579,2024-04-06 08:00:00,Phone,Peripherals,92.18,2,18.0,4.7,West,Cash
+1580,2024-04-06 12:00:00,Phone,Electronics,71.62,10,31.0,1.8,Central,PayPal
+1581,2024-04-06 16:00:00,Case,Electronics,70.67,11,69.0,3.9,East,Bank Transfer
+1582,2024-04-06 20:00:00,Laptop,Peripherals,19.7,11,49.0,4.5,West,Credit Card
+1583,2024-04-07 00:00:00,Headphones,Electronics,,11,23.0,3.1,East,Credit Card
+1584,2024-04-07 04:00:00,Phone,Accessories,171.08,8,56.0,3.7,West,PayPal
+1585,2024-04-07 08:00:00,Case,,31.64,7,27.0,4.3,East,Bank Transfer
+1586,2024-04-07 12:00:00,Monitor,Electronics,51.99,7,24.0,2.0,South,Cash
+1587,2024-04-07 16:00:00,Case,Peripherals,75.7,14,43.0,2.2,North,PayPal
+1588,2024-04-07 20:00:00,Tablet,Electronics,278.39,8,51.0,1.0,North,Bank Transfer
+1589,2024-04-08 00:00:00,Headphones,Electronics,64.16,12,47.0,4.9,South,Credit Card
+1590,2024-04-08 04:00:00,Charger,Peripherals,36.79,12,53.0,4.7,West,Cash
+1591,2024-04-08 08:00:00,Laptop,Peripherals,32.34,13,38.0,4.1,Central,Bank Transfer
+1592,2024-04-08 12:00:00,Keyboard,Accessories,52.6,14,34.0,1.3,West,Cash
+1593,2024-04-08 16:00:00,Charger,Peripherals,21.99,11,50.0,2.8,North,Bank Transfer
+1594,2024-04-08 20:00:00,Headphones,Accessories,56.2,1,27.0,1.4,Central,Bank Transfer
+1595,2024-04-09 00:00:00,Headphones,Peripherals,51.83,13,68.0,1.1,East,Bank Transfer
+1596,2024-04-09 04:00:00,Headphones,Electronics,281.89,1,64.0,3.5,Central,Bank Transfer
+1597,2024-04-09 08:00:00,,Accessories,50.22,8,59.0,4.8,West,Cash
+1598,2024-04-09 12:00:00,Monitor,Accessories,7.97,4,68.0,4.6,South,PayPal
+1599,2024-04-09 16:00:00,Headphones,Accessories,791.17,5,29.0,3.8,East,Cash
+1600,2024-04-09 20:00:00,Case,Electronics,142.14,8,33.0,1.4,West,Bank Transfer
+1601,2024-04-10 00:00:00,Charger,Electronics,438.06,5,58.0,2.1,,Cash
+1602,2024-04-10 04:00:00,Keyboard,Electronics,17.16,10,49.0,2.3,Central,Cash
+1603,2024-04-10 08:00:00,Headphones,Electronics,$43.74,4,32.0,4.1,,Cash
+1604,2024-04-10 12:00:00,Case,Electronics,107.17,12,44.0,4.2,,Bank Transfer
+1605,2024-04-10 16:00:00,Monitor,Accessories,93.35,6,45.0,2.5,South,Cash
+1606,2024-04-10 20:00:00,Tablet,Electronics,74.21,13,34.0,2.7,Central,Credit Card
+1607,2024-04-11 00:00:00,Monitor,Accessories,6.05,12,63.0,1.2,West,Bank Transfer
+1608,2024-04-11 04:00:00,Keyboard,Electronics,9.85,5,67.0,2.2,South,Cash
+1609,2024-04-11 08:00:00,Headphones,Peripherals,249.02,14,19.0,2.8,West,Credit Card
+1610,2024-04-11 12:00:00,Keyboard,Accessories,,7,53.0,1.5,Central,Cash
+1611,2024-04-11 16:00:00,Charger,Peripherals,49.07,14,67.0,2.8,West,PayPal
+1612,2024-04-11 20:00:00,Phone,Accessories,219.3,10,24.0,4.4,East,Cash
+1613,2024-04-12 00:00:00,Headphones,Peripherals,19.62,7,30.0,3.3,Central,Cash
+1614,2024-04-12 04:00:00,Phone,Electronics,24.67,13,32.0,1.3,West,PayPal
+1615,2024-04-12 08:00:00,Case,Electronics,18.13,4,42.0,1.8,North,Bank Transfer
+1616,2024-04-12 12:00:00,Tablet,Electronics,$23.34,12,40.0,2.9,West,PayPal
+1617,2024-04-12 16:00:00,Laptop,Accessories,112.47,13,39.0,2.4,East,Bank Transfer
+1618,2024-04-12 20:00:00,Keyboard,Peripherals,,5,43.0,2.4,South,PayPal
+1619,2024-04-13 00:00:00,Monitor,Electronics,512.73,13,50.0,,South,Cash
+1620,2024-04-13 04:00:00,Tablet,Peripherals,$86.49,3,28.0,3.3,South,Cash
+1621,2024-04-13 08:00:00,Headphones,Peripherals,161.5,4,27.0,4.2,North,Bank Transfer
+1622,2024-04-13 12:00:00,Phone,Electronics,89.12,14,42.0,2.4,East,Bank Transfer
+1623,2024-04-13 16:00:00,Monitor,Electronics,183.88,4,54.0,4.2,Central,Credit Card
+1624,2024-04-13 20:00:00,Phone,Peripherals,22.92,3,65.0,2.4,South,Credit Card
+1625,2024-04-14 00:00:00,Charger,Electronics,232.05,13,60.0,1.2,East,Cash
+1626,2024-04-14 04:00:00,Phone,Electronics,62.86,10,55.0,3.2,West,Cash
+1627,2024-04-14 08:00:00,Charger,Electronics,182.96,5,58.0,3.4,North,Credit Card
+1628,2024-04-14 12:00:00,Case,Accessories,,5,62.0,4.7,East,Credit Card
+1629,2024-04-14 16:00:00,Monitor,Peripherals,65.4,11,41.0,3.9,East,Bank Transfer
+1630,2024-04-14 20:00:00,Monitor,Peripherals,63.13,7,57.0,,Central,PayPal
+1631,2024-04-15 00:00:00,Laptop,Accessories,29.39,4,63.0,4.6,East,Bank Transfer
+1632,2024-04-15 04:00:00,Headphones,Peripherals,74.67,13,50.0,3.4,Central,Credit Card
+1633,2024-04-15 08:00:00,Charger,Electronics,254.58,4,34.0,3.1,North,Cash
+1634,2024-04-15 12:00:00,,Peripherals,27.22,9,41.0,3.2,North,Credit Card
+1635,2024-04-15 16:00:00,Phone,Electronics,142.86,6,,4.9,West,Cash
+1636,2024-04-15 20:00:00,Phone,Accessories,$17.68,4,19.0,,Central,Cash
+1637,2024-04-16 00:00:00,Laptop,Electronics,450.09,2,49.0,1.4,Central,Cash
+1638,2024-04-16 04:00:00,,Peripherals,119.65,6,41.0,4.1,South,Cash
+1639,2024-04-16 08:00:00,Phone,Peripherals,306.47,2,,1.7,South,PayPal
+1640,2024-04-16 12:00:00,Keyboard,Peripherals,$106.92,5,21.0,2.8,West,Credit Card
+1641,2024-04-16 16:00:00,Case,Accessories,80.69,6,34.0,1.8,North,Bank Transfer
+1642,2024-04-16 20:00:00,Case,Accessories,120.65,4,34.0,3.8,South,Cash
+1643,2024-04-17 00:00:00,Keyboard,Peripherals,47.63,14,67.0,4.5,East,Cash
+1644,2024-04-17 04:00:00,Laptop,Electronics,10.83,13,65.0,2.2,North,Bank Transfer
+1645,2024-04-17 08:00:00,Keyboard,Accessories,85.4,3,47.0,1.3,East,Bank Transfer
+1646,2024-04-17 12:00:00,Charger,Peripherals,25.65,7,57.0,2.2,Central,Cash
+1647,2024-04-17 16:00:00,Charger,Peripherals,18.14,2,28.0,,North,Bank Transfer
+1648,2024-04-17 20:00:00,Laptop,Accessories,103.16,13,38.0,2.3,West,Bank Transfer
+1649,2024-04-18 00:00:00,Keyboard,Accessories,41.3,11,38.0,2.1,Central,PayPal
+1650,2024-04-18 04:00:00,Charger,Accessories,152.58,14,35.0,1.7,Central,Bank Transfer
+1651,2024-04-18 08:00:00,Monitor,Electronics,,6,46.0,3.0,East,Credit Card
+1652,2024-04-18 12:00:00,Keyboard,Electronics,34.1,13,41.0,2.1,Central,Credit Card
+1653,2024-04-18 16:00:00,Monitor,Peripherals,172.48,4,27.0,,South,Credit Card
+1654,2024-04-18 20:00:00,Charger,Accessories,72.23,6,62.0,1.3,North,Cash
+1655,2024-04-19 00:00:00,Case,Electronics,12.46,4,34.0,3.7,South,Credit Card
+1656,2024-04-19 04:00:00,Charger,Accessories,70.65,4,35.0,2.0,East,PayPal
+1657,2024-04-19 08:00:00,Monitor,Peripherals,8187.04,4,59.0,3.0,East,Credit Card
+1658,2024-04-19 12:00:00,,Electronics,$33.83,9,65.0,2.1,North,Cash
+1659,2024-04-19 16:00:00,Headphones,Electronics,$99.29,7,37.0,3.9,Central,PayPal
+1660,2024-04-19 20:00:00,Phone,Electronics,23.35,3,54.0,4.8,,Credit Card
+1661,2024-04-20 00:00:00,Keyboard,Peripherals,47.62,3,62.0,4.7,East,PayPal
+1662,2024-04-20 04:00:00,Tablet,Accessories,162.36,6,35.0,3.3,North,PayPal
+1663,2024-04-20 08:00:00,Charger,Electronics,67.98,6,34.0,2.9,,Cash
+1664,2024-04-20 12:00:00,Case,Peripherals,198.2,4,26.0,4.3,Central,Cash
+1665,2024-04-20 16:00:00,Laptop,Accessories,83.54,9,31.0,3.7,East,PayPal
+1666,2024-04-20 20:00:00,Charger,Peripherals,502.07,4,66.0,1.7,North,Credit Card
+1667,2024-04-21 00:00:00,Case,Accessories,11.42,9,46.0,4.3,North,Cash
+1668,2024-04-21 04:00:00,Headphones,Peripherals,43.94,4,48.0,2.7,North,PayPal
+1669,2024-04-21 08:00:00,Charger,Accessories,18.46,2,21.0,1.8,East,Bank Transfer
+1670,2024-04-21 12:00:00,Monitor,Electronics,19.76,2,35.0,2.1,West,Bank Transfer
+1671,2024-04-21 16:00:00,Laptop,Accessories,19.94,5,37.0,2.1,,Cash
+1672,2024-04-21 20:00:00,Case,Peripherals,64.57,4,64.0,3.1,Central,Credit Card
+1673,2024-04-22 00:00:00,Case,Peripherals,68.46,7,60.0,1.9,North,Bank Transfer
+1674,2024-04-22 04:00:00,Case,Accessories,83.72,14,61.0,1.5,West,Bank Transfer
+1675,2024-04-22 08:00:00,Headphones,Electronics,17.76,11,26.0,1.5,East,Bank Transfer
+1676,2024-04-22 12:00:00,Charger,Electronics,,5,30.0,3.3,North,Credit Card
+1677,2024-04-22 16:00:00,Headphones,Accessories,20.82,6,32.0,3.9,North,Credit Card
+1678,2024-04-22 20:00:00,Keyboard,Accessories,139.2,10,44.0,2.3,Central,Cash
+1679,2024-04-23 00:00:00,Phone,Peripherals,22.87,4,32.0,1.1,Central,Cash
+1680,2024-04-23 04:00:00,Phone,Electronics,44.09,13,45.0,1.5,North,Bank Transfer
+1681,2024-04-23 08:00:00,Keyboard,Accessories,95.61,12,54.0,4.7,North,Credit Card
+1682,2024-04-23 12:00:00,Charger,Electronics,29.5,2,36.0,3.0,Central,PayPal
+1683,2024-04-23 16:00:00,Monitor,Accessories,109.28,13,43.0,2.8,West,Bank Transfer
+1684,2024-04-23 20:00:00,Headphones,Accessories,269.37,10,69.0,1.2,South,Cash
+1685,2024-04-24 00:00:00,Laptop,Electronics,66.0,9,43.0,3.9,South,Credit Card
+1686,2024-04-24 04:00:00,Case,Accessories,134.51,10,42.0,3.1,North,Cash
+1687,2024-04-24 08:00:00,Case,Accessories,6.87,7,43.0,1.8,Central,Cash
+1688,2024-04-24 12:00:00,Charger,Peripherals,35.55,4,43.0,1.4,East,Credit Card
+1689,2024-04-24 16:00:00,Monitor,Accessories,65.69,3,63.0,2.5,East,Bank Transfer
+1690,2024-04-24 20:00:00,Phone,Accessories,19.05,10,45.0,4.3,,Credit Card
+1691,2024-04-25 00:00:00,Phone,Accessories,67.2,14,66.0,4.5,West,Bank Transfer
+1692,2024-04-25 04:00:00,Case,Peripherals,157.58,3,35.0,,South,Cash
+1693,2024-04-25 08:00:00,Charger,Electronics,8.33,9,49.0,3.9,North,Credit Card
+1694,2024-04-25 12:00:00,Headphones,Peripherals,16.63,5,20.0,1.5,West,PayPal
+1695,2024-04-25 16:00:00,Phone,Peripherals,65.68,13,19.0,3.4,East,Bank Transfer
+1696,2024-04-25 20:00:00,,Electronics,86.52,3,50.0,3.7,Central,PayPal
+1697,2024-04-26 00:00:00,,Peripherals,114.21,5,59.0,1.8,Central,Bank Transfer
+1698,2024-04-26 04:00:00,Phone,Electronics,61.0,2,36.0,4.5,North,Credit Card
+1699,2024-04-26 08:00:00,Phone,Peripherals,86.62,11,34.0,1.8,South,PayPal
+1700,2024-04-26 12:00:00,Tablet,Electronics,134.76,4,61.0,2.3,North,Credit Card
+1701,2024-04-26 16:00:00,Phone,Accessories,36.07,10,50.0,3.5,Central,Bank Transfer
+1702,2024-04-26 20:00:00,Keyboard,Peripherals,29.71,2,29.0,3.6,East,Bank Transfer
+1703,2024-04-27 00:00:00,Laptop,Peripherals,46.13,2,66.0,3.8,Central,Bank Transfer
+1704,2024-04-27 04:00:00,Keyboard,Peripherals,66.65,12,20.0,1.4,West,Bank Transfer
+1705,2024-04-27 08:00:00,Charger,Peripherals,28.27,8,60.0,4.4,Central,Cash
+1706,2024-04-27 12:00:00,Charger,,36.83,1,66.0,3.1,Central,Bank Transfer
+1707,2024-04-27 16:00:00,Headphones,Peripherals,81.26,14,43.0,2.9,,PayPal
+1708,2024-04-27 20:00:00,Keyboard,Accessories,63.93,7,52.0,4.9,South,Bank Transfer
+1709,2024-04-28 00:00:00,Keyboard,Accessories,,5,,4.0,Central,Credit Card
+1710,2024-04-28 04:00:00,Keyboard,Accessories,9.57,11,69.0,1.5,North,Cash
+1711,2024-04-28 08:00:00,Monitor,Accessories,54.41,8,53.0,4.0,,PayPal
+1712,2024-04-28 12:00:00,Phone,Electronics,20.7,1,24.0,1.4,North,Cash
+1713,2024-04-28 16:00:00,Laptop,Electronics,145.92,11,63.0,1.1,West,Cash
+1714,2024-04-28 20:00:00,Headphones,Peripherals,40.1,7,63.0,2.6,Central,Cash
+1715,2024-04-29 00:00:00,Keyboard,Electronics,20.16,5,53.0,5.0,West,Credit Card
+1716,2024-04-29 04:00:00,Keyboard,Electronics,51.34,4,33.0,,West,Cash
+1717,2024-04-29 08:00:00,Tablet,Peripherals,194.55,7,41.0,3.7,South,Cash
+1718,2024-04-29 12:00:00,Headphones,Peripherals,102.6,10,18.0,1.7,Central,Bank Transfer
+1719,2024-04-29 16:00:00,Keyboard,Peripherals,68.03,2,66.0,3.9,North,Credit Card
+1720,2024-04-29 20:00:00,Headphones,Electronics,14.5,12,42.0,3.0,North,PayPal
+1721,2024-04-30 00:00:00,Phone,Electronics,276.33,1,27.0,3.7,Central,PayPal
+1722,2024-04-30 04:00:00,Tablet,Peripherals,29.32,1,33.0,1.8,South,PayPal
+1723,2024-04-30 08:00:00,Headphones,,138.9,11,33.0,4.0,South,Credit Card
+1724,2024-04-30 12:00:00,Laptop,Peripherals,39.43,12,25.0,5.0,South,PayPal
+1725,2024-04-30 16:00:00,Laptop,Accessories,126.15,1,46.0,3.7,North,Credit Card
+1726,2024-04-30 20:00:00,Charger,Accessories,201.72,12,56.0,3.0,West,Bank Transfer
+1727,2024-05-01 00:00:00,Tablet,Peripherals,104.39,5,45.0,4.7,South,Bank Transfer
+1728,2024-05-01 04:00:00,Tablet,Peripherals,116.26,10,23.0,1.1,North,Credit Card
+1729,2024-05-01 08:00:00,Charger,Peripherals,49.48,7,33.0,3.9,North,PayPal
+1730,2024-05-01 12:00:00,Headphones,Electronics,35.38,2,37.0,4.6,West,Credit Card
+1731,2024-05-01 16:00:00,Tablet,Accessories,62.7,10,33.0,1.2,Central,Credit Card
+1732,2024-05-01 20:00:00,Laptop,Electronics,38.86,8,24.0,2.8,Central,Cash
+1733,2024-05-02 00:00:00,Laptop,Electronics,643.68,4,58.0,1.8,South,Credit Card
+1734,2024-05-02 04:00:00,Keyboard,Peripherals,20.24,12,31.0,3.3,South,Cash
+1735,2024-05-02 08:00:00,Phone,Electronics,148.72,3,60.0,3.6,West,Bank Transfer
+1736,2024-05-02 12:00:00,Tablet,Peripherals,91.58,10,43.0,2.2,South,Cash
+1737,2024-05-02 16:00:00,Headphones,Accessories,,11,43.0,2.8,West,Credit Card
+1738,2024-05-02 20:00:00,Charger,Peripherals,239.82,8,31.0,2.1,North,Bank Transfer
+1739,2024-05-03 00:00:00,Charger,Electronics,73.58,2,24.0,2.5,South,Cash
+1740,2024-05-03 04:00:00,Headphones,Electronics,28.94,11,50.0,1.6,North,Credit Card
+1741,2024-05-03 08:00:00,Monitor,Peripherals,73.09,11,43.0,4.5,East,Bank Transfer
+1742,2024-05-03 12:00:00,Case,Peripherals,45.46,13,62.0,1.0,West,Cash
+1743,2024-05-03 16:00:00,Phone,Electronics,90.31,3,37.0,4.5,East,Credit Card
+1744,2024-05-03 20:00:00,Charger,Accessories,123.11,12,20.0,3.3,South,Credit Card
+1745,2024-05-04 00:00:00,Tablet,Accessories,23.12,3,69.0,2.3,North,PayPal
+1746,2024-05-04 04:00:00,Phone,Peripherals,180.43,10,21.0,3.9,South,PayPal
+1747,2024-05-04 08:00:00,Tablet,Accessories,42.31,11,43.0,3.0,East,Cash
+1748,2024-05-04 12:00:00,Monitor,Electronics,,1,28.0,3.0,South,Cash
+1749,2024-05-04 16:00:00,Laptop,Peripherals,101.19,6,19.0,1.4,Central,Cash
+1750,2024-05-04 20:00:00,Phone,Electronics,78.84,2,31.0,2.6,East,Credit Card
+1751,2024-05-05 00:00:00,Keyboard,Electronics,48.95,1,61.0,2.0,South,Cash
+1752,2024-05-05 04:00:00,Charger,Accessories,33.5,2,47.0,1.1,,Credit Card
+1753,2024-05-05 08:00:00,Phone,Peripherals,$41.72,12,66.0,2.4,South,Cash
+1754,2024-05-05 12:00:00,Phone,Peripherals,261.17,6,29.0,1.4,North,Credit Card
+1755,2024-05-05 16:00:00,Phone,Accessories,22.97,14,43.0,2.0,Central,Credit Card
+1756,2024-05-05 20:00:00,Case,Electronics,26.6,4,61.0,1.4,South,PayPal
+1757,2024-05-06 00:00:00,Phone,Electronics,25.45,6,50.0,1.4,Central,Bank Transfer
+1758,2024-05-06 04:00:00,Tablet,Electronics,62.54,12,30.0,1.8,,Credit Card
+1759,2024-05-06 08:00:00,Laptop,Electronics,11.89,9,31.0,5.0,North,Cash
+1760,2024-05-06 12:00:00,Monitor,Peripherals,14.1,13,41.0,1.0,East,PayPal
+1761,2024-05-06 16:00:00,Headphones,Peripherals,42.06,10,51.0,3.6,North,Cash
+1762,2024-05-06 20:00:00,Phone,Accessories,15.06,12,61.0,1.6,Central,Cash
+1763,2024-05-07 00:00:00,Charger,Accessories,16.34,10,43.0,4.7,West,Credit Card
+1764,2024-05-07 04:00:00,Phone,Peripherals,15.18,8,38.0,1.4,,Credit Card
+1765,2024-05-07 08:00:00,Charger,Peripherals,23.42,1,45.0,4.8,Central,Bank Transfer
+1766,2024-05-07 12:00:00,Tablet,Electronics,113.44,13,65.0,3.4,North,Credit Card
+1767,2024-05-07 16:00:00,Charger,Electronics,141.98,8,53.0,,North,Credit Card
+1768,2024-05-07 20:00:00,Keyboard,Accessories,372.04,9,57.0,4.6,,Bank Transfer
+1769,2024-05-08 00:00:00,Headphones,Peripherals,358.66,6,19.0,3.1,North,Cash
+1770,2024-05-08 04:00:00,Laptop,Accessories,119.86,10,59.0,2.1,South,Bank Transfer
+1771,2024-05-08 08:00:00,Charger,Peripherals,152.58,5,26.0,4.1,East,Bank Transfer
+1772,2024-05-08 12:00:00,Charger,Electronics,62.25,6,40.0,4.7,West,Bank Transfer
+1773,2024-05-08 16:00:00,Laptop,Accessories,91.82,13,32.0,2.9,South,PayPal
+1774,2024-05-08 20:00:00,Headphones,Accessories,381.31,6,30.0,2.3,North,Cash
+1775,2024-05-09 00:00:00,,Peripherals,79.14,9,40.0,,South,PayPal
+1776,2024-05-09 04:00:00,Charger,Electronics,172.99,4,34.0,3.7,Central,PayPal
+1777,2024-05-09 08:00:00,Laptop,Accessories,21.45,2,65.0,4.6,North,Credit Card
+1778,2024-05-09 12:00:00,Keyboard,Electronics,28.04,11,19.0,3.8,West,Bank Transfer
+1779,2024-05-09 16:00:00,Keyboard,Accessories,74.59,11,37.0,,North,Bank Transfer
+1780,2024-05-09 20:00:00,Tablet,Electronics,63.43,9,37.0,4.7,West,PayPal
+1781,2024-05-10 00:00:00,Laptop,Peripherals,29.37,2,63.0,1.4,West,Credit Card
+1782,2024-05-10 04:00:00,Tablet,Accessories,606.3,10,20.0,2.1,East,Credit Card
+1783,2024-05-10 08:00:00,Keyboard,Accessories,64.88,9,29.0,3.1,East,Credit Card
+1784,2024-05-10 12:00:00,Headphones,Electronics,35.07,2,57.0,3.3,South,Cash
+1785,2024-05-10 16:00:00,Phone,Electronics,63.54,12,19.0,1.1,South,PayPal
+1786,2024-05-10 20:00:00,Laptop,Accessories,56.0,8,53.0,4.1,West,Cash
+1787,2024-05-11 00:00:00,Monitor,Peripherals,65.88,9,31.0,2.4,North,Credit Card
+1788,2024-05-11 04:00:00,Keyboard,Electronics,11.09,12,33.0,2.6,Central,Credit Card
+1789,2024-05-11 08:00:00,Keyboard,Electronics,198.73,10,36.0,4.2,Central,Credit Card
+1790,2024-05-11 12:00:00,Monitor,Electronics,210.36,9,51.0,2.5,North,Bank Transfer
+1791,2024-05-11 16:00:00,Case,Accessories,237.54,10,61.0,1.2,North,PayPal
+1792,2024-05-11 20:00:00,Keyboard,Accessories,75.6,9,63.0,1.7,East,Bank Transfer
+1793,2024-05-12 00:00:00,Charger,Accessories,105.9,2,23.0,4.8,Central,Cash
+1794,2024-05-12 04:00:00,Headphones,Accessories,22.96,4,30.0,1.3,West,Bank Transfer
+1795,2024-05-12 08:00:00,Laptop,Peripherals,,7,53.0,2.4,South,PayPal
+1796,2024-05-12 12:00:00,Monitor,Peripherals,70.23,12,39.0,3.0,East,Bank Transfer
+1797,2024-05-12 16:00:00,Charger,Accessories,,2,35.0,3.0,Central,Credit Card
+1798,2024-05-12 20:00:00,Monitor,Peripherals,129.64,1,29.0,1.0,North,Cash
+1799,2024-05-13 00:00:00,Laptop,Electronics,134.75,3,69.0,3.0,Central,Cash
+1800,2024-05-13 04:00:00,Tablet,Electronics,58.01,12,,2.5,West,Credit Card
+1801,2024-05-13 08:00:00,Laptop,Electronics,84.64,4,68.0,4.9,East,Credit Card
+1802,2024-05-13 12:00:00,Case,Accessories,19.46,8,57.0,1.6,North,Credit Card
+1803,2024-05-13 16:00:00,Laptop,Electronics,189.27,6,24.0,2.4,West,PayPal
+1804,2024-05-13 20:00:00,Laptop,Peripherals,22.22,11,49.0,2.7,South,Bank Transfer
+1805,2024-05-14 00:00:00,Case,Accessories,26.97,2,65.0,2.6,East,Cash
+1806,2024-05-14 04:00:00,Headphones,Peripherals,58.11,9,36.0,3.7,West,Bank Transfer
+1807,2024-05-14 08:00:00,Keyboard,Electronics,166.42,14,23.0,1.9,West,Credit Card
+1808,2024-05-14 12:00:00,Laptop,Electronics,166.33,2,37.0,1.9,North,Credit Card
+1809,2024-05-14 16:00:00,Case,Electronics,54.34,13,44.0,3.9,South,Bank Transfer
+1810,2024-05-14 20:00:00,Charger,Accessories,118.28,12,60.0,3.0,West,Cash
+1811,2024-05-15 00:00:00,Tablet,Peripherals,10.08,5,54.0,2.7,East,PayPal
+1812,2024-05-15 04:00:00,Tablet,Accessories,26.59,12,65.0,1.7,West,Bank Transfer
+1813,2024-05-15 08:00:00,Laptop,Accessories,27.14,4,24.0,1.8,Central,Credit Card
+1814,2024-05-15 12:00:00,,Electronics,190.99,13,22.0,1.0,East,Credit Card
+1815,2024-05-15 16:00:00,Headphones,Accessories,105.07,7,28.0,1.4,East,PayPal
+1816,2024-05-15 20:00:00,Charger,Accessories,65.67,8,32.0,3.2,West,Bank Transfer
+1817,2024-05-16 00:00:00,Laptop,Electronics,72.37,5,20.0,4.6,North,PayPal
+1818,2024-05-16 04:00:00,Tablet,Accessories,262.0,10,22.0,2.1,East,PayPal
+1819,2024-05-16 08:00:00,Headphones,Electronics,46.05,14,40.0,2.3,Central,Cash
+1820,2024-05-16 12:00:00,Laptop,Electronics,14.67,14,54.0,1.5,North,Cash
+1821,2024-05-16 16:00:00,Monitor,Electronics,161.94,5,26.0,2.6,North,Credit Card
+1822,2024-05-16 20:00:00,Headphones,Electronics,65.49,2,32.0,,North,Bank Transfer
+1823,2024-05-17 00:00:00,Case,Accessories,141.69,8,20.0,4.7,East,Cash
+1824,2024-05-17 04:00:00,Monitor,Electronics,52.21,14,46.0,3.7,North,Credit Card
+1825,2024-05-17 08:00:00,Keyboard,Electronics,23.6,2,23.0,5.0,,Bank Transfer
+1826,2024-05-17 12:00:00,Headphones,Accessories,81.68,10,34.0,4.5,North,Credit Card
+1827,2024-05-17 16:00:00,Tablet,Accessories,55.16,12,43.0,2.9,Central,Cash
+1828,2024-05-17 20:00:00,Phone,Peripherals,65.69,6,38.0,3.1,South,Credit Card
+1829,2024-05-18 00:00:00,Monitor,Accessories,274.94,8,25.0,1.8,Central,Bank Transfer
+1830,2024-05-18 04:00:00,Keyboard,Accessories,18.2,6,38.0,2.8,East,Bank Transfer
+1831,2024-05-18 08:00:00,Charger,Peripherals,72.67,4,28.0,4.6,North,Credit Card
+1832,2024-05-18 12:00:00,Charger,Accessories,24.07,13,55.0,1.2,North,Bank Transfer
+1833,2024-05-18 16:00:00,Tablet,Accessories,4.09,4,25.0,4.5,West,Credit Card
+1834,2024-05-18 20:00:00,Headphones,Accessories,51.99,6,59.0,2.4,North,Bank Transfer
+1835,2024-05-19 00:00:00,Laptop,Accessories,56.32,14,41.0,4.6,Central,Credit Card
+1836,2024-05-19 04:00:00,Headphones,Peripherals,101.85,13,52.0,4.8,East,Credit Card
+1837,2024-05-19 08:00:00,Tablet,Accessories,$43.92,4,31.0,,South,Credit Card
+1838,2024-05-19 12:00:00,Charger,Accessories,12.32,8,31.0,3.7,North,PayPal
+1839,2024-05-19 16:00:00,Headphones,Peripherals,23.99,9,27.0,2.8,,Bank Transfer
+1840,2024-05-19 20:00:00,Charger,,203.76,1,29.0,4.3,North,Cash
+1841,2024-05-20 00:00:00,Monitor,Peripherals,$23.65,13,55.0,4.8,East,Credit Card
+1842,2024-05-20 04:00:00,Keyboard,Electronics,265.93,4,,4.1,Central,PayPal
+1843,2024-05-20 08:00:00,Laptop,Peripherals,156.02,4,63.0,3.5,East,Cash
+1844,2024-05-20 12:00:00,Monitor,Peripherals,39.73,2,51.0,3.4,South,Credit Card
+1845,2024-05-20 16:00:00,Charger,Accessories,26.34,6,58.0,4.4,North,Cash
+1846,2024-05-20 20:00:00,Charger,Electronics,155.7,3,27.0,3.2,South,PayPal
+1847,2024-05-21 00:00:00,Phone,Accessories,42.91,7,34.0,4.2,Central,Cash
+1848,2024-05-21 04:00:00,Phone,Electronics,11.64,13,34.0,3.0,East,Credit Card
+1849,2024-05-21 08:00:00,Monitor,Peripherals,95.81,11,20.0,1.2,South,Cash
+1850,2024-05-21 12:00:00,Case,Peripherals,82.87,11,48.0,2.5,South,Cash
+1851,2024-05-21 16:00:00,Monitor,Electronics,170.32,5,68.0,2.8,Central,Credit Card
+1852,2024-05-21 20:00:00,Phone,Accessories,77.45,4,18.0,1.6,North,PayPal
+1853,2024-05-22 00:00:00,Charger,Accessories,31.53,5,29.0,1.4,South,PayPal
+1854,2024-05-22 04:00:00,Tablet,Accessories,194.35,8,56.0,3.1,Central,Cash
+1855,2024-05-22 08:00:00,Monitor,Accessories,214.22,3,21.0,1.3,North,Bank Transfer
+1856,2024-05-22 12:00:00,Charger,Peripherals,68.94,14,59.0,2.2,North,Cash
+1857,2024-05-22 16:00:00,Tablet,Peripherals,57.99,7,30.0,4.0,East,Bank Transfer
+1858,2024-05-22 20:00:00,Tablet,Peripherals,14.54,14,51.0,4.9,Central,Cash
+1859,2024-05-23 00:00:00,Phone,Peripherals,29.74,6,59.0,3.9,North,PayPal
+1860,2024-05-23 04:00:00,Monitor,Peripherals,116.84,12,38.0,5.0,East,Cash
+1861,2024-05-23 08:00:00,Headphones,Accessories,31.27,1,39.0,3.8,West,Cash
+1862,2024-05-23 12:00:00,Laptop,Accessories,12.72,13,21.0,2.2,Central,Bank Transfer
+1863,2024-05-23 16:00:00,Phone,Accessories,1800.6,7,35.0,,West,PayPal
+1864,2024-05-23 20:00:00,Phone,Accessories,12.64,14,22.0,3.8,North,Bank Transfer
+1865,2024-05-24 00:00:00,Headphones,Peripherals,521.52,13,36.0,2.5,Central,Cash
+1866,2024-05-24 04:00:00,Laptop,Peripherals,40.15,7,19.0,1.1,East,Credit Card
+1867,2024-05-24 08:00:00,,Peripherals,50.17,14,29.0,3.8,North,Cash
+1868,2024-05-24 12:00:00,Case,Electronics,,12,34.0,1.1,Central,Cash
+1869,2024-05-24 16:00:00,Monitor,Accessories,119.44,1,27.0,3.5,Central,Bank Transfer
+1870,2024-05-24 20:00:00,Case,Accessories,12.94,9,51.0,1.7,West,Credit Card
+1871,2024-05-25 00:00:00,Charger,Peripherals,8.67,6,23.0,3.3,North,Credit Card
+1872,2024-05-25 04:00:00,Keyboard,Accessories,273.19,12,25.0,3.0,East,Bank Transfer
+1873,2024-05-25 08:00:00,Phone,Accessories,24.44,2,68.0,1.1,East,PayPal
+1874,2024-05-25 12:00:00,Laptop,Peripherals,115.13,5,28.0,2.5,North,Credit Card
+1875,2024-05-25 16:00:00,Phone,Electronics,18.44,13,29.0,3.4,North,Credit Card
+1876,2024-05-25 20:00:00,Tablet,Electronics,110.88,11,26.0,4.4,,Bank Transfer
+1877,2024-05-26 00:00:00,,Electronics,293.99,4,19.0,4.6,West,PayPal
+1878,2024-05-26 04:00:00,,Peripherals,32.23,7,25.0,,,PayPal
+1879,2024-05-26 08:00:00,Charger,Accessories,7.9,8,28.0,3.9,,Cash
+1880,2024-05-26 12:00:00,Charger,Peripherals,295.54,11,53.0,2.3,South,Cash
+1881,2024-05-26 16:00:00,Charger,Peripherals,137.86,14,27.0,2.4,South,Bank Transfer
+1882,2024-05-26 20:00:00,Case,Accessories,34.0,11,38.0,1.8,Central,PayPal
+1883,2024-05-27 00:00:00,Tablet,Electronics,43.91,1,37.0,3.2,East,Bank Transfer
+1884,2024-05-27 04:00:00,Keyboard,Electronics,17.98,5,65.0,2.3,West,Cash
+1885,2024-05-27 08:00:00,Keyboard,Peripherals,225.94,3,25.0,1.3,Central,Bank Transfer
+1886,2024-05-27 12:00:00,Charger,Electronics,31.99,1,53.0,3.7,North,Bank Transfer
+1887,2024-05-27 16:00:00,,Peripherals,13.21,12,46.0,3.8,South,Credit Card
+1888,2024-05-27 20:00:00,Case,Peripherals,67.6,3,59.0,2.4,East,Credit Card
+1889,2024-05-28 00:00:00,Headphones,Accessories,,14,29.0,,Central,Credit Card
+1890,2024-05-28 04:00:00,Laptop,Accessories,19.49,6,31.0,2.7,East,Cash
+1891,2024-05-28 08:00:00,Monitor,Accessories,35.51,14,65.0,2.8,South,Bank Transfer
+1892,2024-05-28 12:00:00,Monitor,Peripherals,59.52,7,67.0,3.7,Central,Credit Card
+1893,2024-05-28 16:00:00,Laptop,Accessories,13.72,8,38.0,2.3,Central,Credit Card
+1894,2024-05-28 20:00:00,Charger,Electronics,218.14,13,39.0,3.7,East,Credit Card
+1895,2024-05-29 00:00:00,Headphones,Electronics,107.46,11,38.0,4.5,South,Cash
+1896,2024-05-29 04:00:00,Headphones,Peripherals,37.89,4,61.0,1.9,North,Cash
+1897,2024-05-29 08:00:00,Case,Peripherals,22.12,3,67.0,4.9,Central,Bank Transfer
+1898,2024-05-29 12:00:00,Headphones,Accessories,49.94,5,47.0,2.5,North,Bank Transfer
+1899,2024-05-29 16:00:00,Monitor,Peripherals,134.21,9,56.0,2.1,South,Bank Transfer
+1900,2024-05-29 20:00:00,Tablet,Peripherals,,13,37.0,2.7,Central,Credit Card
+1901,2024-05-30 00:00:00,Charger,Electronics,157.35,6,41.0,1.4,Central,PayPal
+1902,2024-05-30 04:00:00,Headphones,Electronics,33.77,9,40.0,1.5,North,Cash
+1903,2024-05-30 08:00:00,Case,Accessories,2.93,6,24.0,2.7,,Credit Card
+1904,2024-05-30 12:00:00,Monitor,Peripherals,190.15,2,26.0,4.0,North,Credit Card
+1905,2024-05-30 16:00:00,Tablet,Peripherals,46.19,13,18.0,4.6,North,Bank Transfer
+1906,2024-05-30 20:00:00,Phone,Electronics,106.29,5,43.0,3.7,West,Bank Transfer
+1907,2024-05-31 00:00:00,Phone,Peripherals,289.81,12,55.0,1.4,South,Credit Card
+1908,2024-05-31 04:00:00,Tablet,Electronics,622.91,11,55.0,3.7,South,Cash
+1909,2024-05-31 08:00:00,Monitor,Accessories,28.51,9,61.0,3.5,Central,Cash
+1910,2024-05-31 12:00:00,Case,Electronics,62.42,8,39.0,4.2,East,Credit Card
+1911,2024-05-31 16:00:00,Tablet,Peripherals,214.18,7,61.0,4.3,East,PayPal
+1912,2024-05-31 20:00:00,Charger,Accessories,23.47,1,27.0,4.5,Central,PayPal
+1913,2024-06-01 00:00:00,Charger,Electronics,30.5,4,23.0,2.7,East,Cash
+1914,2024-06-01 04:00:00,Phone,Electronics,30.32,12,34.0,,North,Bank Transfer
+1915,2024-06-01 08:00:00,Headphones,Accessories,53.09,7,68.0,2.1,North,PayPal
+1916,2024-06-01 12:00:00,Case,Accessories,43.81,11,67.0,5.0,West,PayPal
+1917,2024-06-01 16:00:00,Phone,Electronics,30.15,7,55.0,1.7,West,Bank Transfer
+1918,2024-06-01 20:00:00,Headphones,Peripherals,20.79,6,41.0,,Central,PayPal
+1919,2024-06-02 00:00:00,Headphones,Electronics,122.97,8,68.0,1.6,Central,Credit Card
+1920,2024-06-02 04:00:00,Keyboard,Accessories,208.06,11,27.0,4.1,Central,PayPal
+1921,2024-06-02 08:00:00,Charger,Electronics,240.5,13,25.0,2.8,North,Bank Transfer
+1922,2024-06-02 12:00:00,Monitor,Accessories,33.75,6,38.0,2.8,East,Credit Card
+1923,2024-06-02 16:00:00,Laptop,Accessories,128.22,10,23.0,4.8,Central,PayPal
+1924,2024-06-02 20:00:00,Monitor,Peripherals,69.15,3,38.0,4.7,Central,Cash
+1925,2024-06-03 00:00:00,Laptop,Accessories,30.86,4,56.0,2.2,North,Credit Card
+1926,2024-06-03 04:00:00,Tablet,Accessories,113.77,14,41.0,1.8,North,Credit Card
+1927,2024-06-03 08:00:00,Charger,Peripherals,29.47,3,50.0,4.4,North,Cash
+1928,2024-06-03 12:00:00,Headphones,Accessories,,1,35.0,4.6,East,Cash
+1929,2024-06-03 16:00:00,Case,Peripherals,13.78,10,45.0,3.2,Central,PayPal
+1930,2024-06-03 20:00:00,Laptop,Peripherals,34.32,5,69.0,3.5,South,PayPal
+1931,2024-06-04 00:00:00,Monitor,Accessories,70.38,1,49.0,2.0,South,Bank Transfer
+1932,2024-06-04 04:00:00,Headphones,Accessories,262.15,1,29.0,4.2,Central,Bank Transfer
+1933,2024-06-04 08:00:00,Laptop,Electronics,38.34,2,65.0,3.5,Central,Credit Card
+1934,2024-06-04 12:00:00,Laptop,Peripherals,19.33,13,59.0,3.0,Central,Cash
+1935,2024-06-04 16:00:00,Keyboard,Electronics,244.05,4,44.0,1.2,Central,Cash
+1936,2024-06-04 20:00:00,Laptop,Accessories,32.97,6,27.0,4.7,East,Bank Transfer
+1937,2024-06-05 00:00:00,Case,Electronics,9.5,8,63.0,3.5,South,Credit Card
+1938,2024-06-05 04:00:00,Charger,Peripherals,62.37,13,69.0,1.8,West,Credit Card
+1939,2024-06-05 08:00:00,Case,Electronics,39.46,3,59.0,3.4,South,Bank Transfer
+1940,2024-06-05 12:00:00,Phone,Peripherals,544.79,1,49.0,3.7,South,Bank Transfer
+1941,2024-06-05 16:00:00,Headphones,Accessories,87.83,3,59.0,3.1,North,Bank Transfer
+1942,2024-06-05 20:00:00,Charger,Accessories,47.17,12,43.0,3.9,Central,PayPal
+1943,2024-06-06 00:00:00,Keyboard,Peripherals,21.66,3,42.0,3.3,Central,Credit Card
+1944,2024-06-06 04:00:00,Charger,Accessories,75.96,5,28.0,4.8,Central,Credit Card
+1945,2024-06-06 08:00:00,Charger,Accessories,234.33,11,40.0,1.2,North,Credit Card
+1946,2024-06-06 12:00:00,Monitor,Accessories,74.58,12,51.0,1.4,East,Bank Transfer
+1947,2024-06-06 16:00:00,Charger,Accessories,23.4,12,69.0,1.7,East,Bank Transfer
+1948,2024-06-06 20:00:00,Keyboard,Peripherals,93.58,4,57.0,3.8,West,Bank Transfer
+1949,2024-06-07 00:00:00,Case,Electronics,52.01,13,40.0,3.6,East,Bank Transfer
+1950,2024-06-07 04:00:00,Charger,Electronics,85.51,4,46.0,4.6,East,Cash
+1951,2024-06-07 08:00:00,Tablet,Accessories,38.29,9,48.0,3.9,Central,Bank Transfer
+1952,2024-06-07 12:00:00,Headphones,Electronics,37.4,7,24.0,3.0,South,PayPal
+1953,2024-06-07 16:00:00,Charger,Electronics,35.95,4,57.0,5.0,East,Cash
+1954,2024-06-07 20:00:00,Headphones,Accessories,140.08,3,50.0,2.1,East,Cash
+1955,2024-06-08 00:00:00,Tablet,Accessories,37.78,6,38.0,4.3,North,Bank Transfer
+1956,2024-06-08 04:00:00,Tablet,Electronics,34.48,3,19.0,2.7,West,Credit Card
+1957,2024-06-08 08:00:00,Headphones,Peripherals,21.28,6,35.0,3.6,North,Bank Transfer
+1958,2024-06-08 12:00:00,Laptop,Accessories,85.97,11,64.0,3.9,Central,Credit Card
+1959,2024-06-08 16:00:00,Phone,Peripherals,74.57,13,50.0,3.5,South,Bank Transfer
+1960,2024-06-08 20:00:00,Monitor,Electronics,34.86,11,54.0,1.6,West,Bank Transfer
+1961,2024-06-09 00:00:00,Laptop,Accessories,26.86,13,51.0,2.8,North,Credit Card
+1962,2024-06-09 04:00:00,Laptop,Peripherals,,13,37.0,,East,Credit Card
+1963,2024-06-09 08:00:00,Case,Accessories,$8.33,12,52.0,4.4,East,Credit Card
+1964,2024-06-09 12:00:00,Monitor,Electronics,89.4,9,68.0,2.8,West,Credit Card
+1965,2024-06-09 16:00:00,Monitor,Peripherals,198.62,6,67.0,4.7,East,PayPal
+1966,2024-06-09 20:00:00,Laptop,Electronics,1.85,12,35.0,2.8,North,Credit Card
+1967,2024-06-10 00:00:00,Charger,Electronics,120.8,4,63.0,3.2,North,Bank Transfer
+1968,2024-06-10 04:00:00,Case,Accessories,43.8,5,41.0,4.2,East,Bank Transfer
+1969,2024-06-10 08:00:00,Case,Peripherals,70.53,13,25.0,3.3,East,PayPal
+1970,2024-06-10 12:00:00,Tablet,Electronics,39.52,6,47.0,4.8,Central,Credit Card
+1971,2024-06-10 16:00:00,Keyboard,Electronics,160.04,11,61.0,3.6,,Bank Transfer
+1972,2024-06-10 20:00:00,Monitor,Peripherals,78.5,3,27.0,3.1,West,PayPal
+1973,2024-06-11 00:00:00,Laptop,Electronics,62.28,8,40.0,1.1,North,Bank Transfer
+1974,2024-06-11 04:00:00,Tablet,Electronics,22.22,4,69.0,2.7,West,PayPal
+1975,2024-06-11 08:00:00,Headphones,Peripherals,358.63,8,66.0,2.2,,PayPal
+1976,2024-06-11 12:00:00,Phone,Peripherals,55.14,10,28.0,,North,Cash
+1977,2024-06-11 16:00:00,Keyboard,Peripherals,,10,19.0,1.8,Central,Cash
+1978,2024-06-11 20:00:00,Keyboard,Peripherals,375.24,3,43.0,1.8,Central,Credit Card
+1979,2024-06-12 00:00:00,Keyboard,Accessories,9.22,10,53.0,,East,Cash
+1980,2024-06-12 04:00:00,Case,Peripherals,28.36,7,50.0,1.5,West,PayPal
+1981,2024-06-12 08:00:00,Headphones,Accessories,19.36,11,64.0,2.2,,Bank Transfer
+1982,2024-06-12 12:00:00,Keyboard,Accessories,52.03,13,,4.5,East,Bank Transfer
+1983,2024-06-12 16:00:00,Headphones,Accessories,65.84,12,57.0,4.1,West,Credit Card
+1984,2024-06-12 20:00:00,Charger,Electronics,68.71,9,42.0,3.9,East,Cash
+1985,2024-06-13 00:00:00,Keyboard,Accessories,156.67,4,21.0,4.2,North,Credit Card
+1986,2024-06-13 04:00:00,Phone,Accessories,243.13,8,59.0,,Central,PayPal
+1987,2024-06-13 08:00:00,Headphones,Electronics,143.67,3,36.0,4.5,Central,Cash
+1988,2024-06-13 12:00:00,Headphones,Electronics,31.16,7,35.0,1.5,West,Credit Card
+1989,2024-06-13 16:00:00,Phone,Electronics,24.98,3,54.0,2.3,South,Bank Transfer
+1990,2024-06-13 20:00:00,Keyboard,Peripherals,54.75,12,47.0,3.3,Central,Bank Transfer
+1991,2024-06-14 00:00:00,Phone,Electronics,$83.61,7,36.0,,East,Credit Card
+1992,2024-06-14 04:00:00,Headphones,,45.46,14,40.0,3.9,South,Credit Card
+1993,2024-06-14 08:00:00,Phone,Accessories,14.22,11,33.0,2.5,South,Credit Card
+1994,2024-06-14 12:00:00,Headphones,Electronics,107.99,10,,4.1,Central,PayPal
+1995,2024-06-14 16:00:00,Headphones,Peripherals,36.88,10,29.0,3.0,Central,PayPal
+1996,2024-06-14 20:00:00,Charger,Electronics,35.78,11,41.0,1.7,Central,Bank Transfer
+1997,2024-06-15 00:00:00,Laptop,Peripherals,51.7,11,51.0,3.9,East,PayPal
+1998,2024-06-15 04:00:00,Headphones,Electronics,42.95,6,25.0,2.0,South,PayPal
+1999,2024-06-15 08:00:00,Keyboard,Electronics,37.85,2,35.0,3.0,West,Cash
+2000,2024-06-15 12:00:00,Tablet,Electronics,15.18,11,65.0,1.3,East,PayPal
+2001,2024-06-15 16:00:00,Case,Electronics,48.8,3,22.0,3.5,North,Cash
+2002,2024-06-15 20:00:00,Monitor,Peripherals,110.27,6,43.0,3.7,Central,PayPal
+2003,2024-06-16 00:00:00,Laptop,Peripherals,71.14,14,47.0,2.5,South,Bank Transfer
+2004,2024-06-16 04:00:00,Laptop,Accessories,140.91,4,30.0,4.8,East,Credit Card
+2005,2024-06-16 08:00:00,Laptop,Peripherals,26.35,6,36.0,4.5,,Bank Transfer
+2006,2024-06-16 12:00:00,Charger,Electronics,$15.21,1,46.0,3.8,East,PayPal
+2007,2024-06-16 16:00:00,Headphones,Accessories,42.7,10,20.0,3.9,East,Credit Card
+2008,2024-06-16 20:00:00,Charger,Accessories,29.54,12,43.0,2.0,West,Credit Card
+2009,2024-06-17 00:00:00,Headphones,,32.77,1,57.0,3.6,,Credit Card
+2010,2024-06-17 04:00:00,Keyboard,Electronics,67.47,3,29.0,1.8,East,Cash
+2011,2024-06-17 08:00:00,Charger,Peripherals,33.01,8,19.0,1.6,North,Bank Transfer
+2012,2024-06-17 12:00:00,Charger,Electronics,15.64,8,28.0,5.0,South,Cash
+2013,2024-06-17 16:00:00,Case,Accessories,31.22,11,61.0,3.5,South,Credit Card
+2014,2024-06-17 20:00:00,Tablet,Electronics,76.71,4,45.0,2.7,Central,Bank Transfer
+2015,2024-06-18 00:00:00,Charger,Electronics,,6,35.0,2.2,Central,Bank Transfer
+2016,2024-06-18 04:00:00,Case,Peripherals,105.79,8,30.0,3.4,South,PayPal
+2017,2024-06-18 08:00:00,Phone,Peripherals,83.47,7,54.0,1.2,East,Cash
+2018,2024-06-18 12:00:00,Tablet,Accessories,46.15,11,39.0,1.4,East,Cash
+2019,2024-06-18 16:00:00,Keyboard,Electronics,81.85,7,,1.1,West,PayPal
+2020,2024-06-18 20:00:00,Charger,,52.33,13,19.0,3.0,West,Cash
+2021,2024-06-19 00:00:00,Monitor,Peripherals,61.14,4,54.0,3.4,Central,Credit Card
+2022,2024-06-19 04:00:00,Laptop,Electronics,21.34,9,24.0,1.2,South,Credit Card
+2023,2024-06-19 08:00:00,Phone,Electronics,57.05,12,43.0,3.9,East,Cash
+2024,2024-06-19 12:00:00,Phone,Electronics,79.73,10,43.0,1.9,South,PayPal
+2025,2024-06-19 16:00:00,Keyboard,Peripherals,76.79,6,41.0,3.7,North,Bank Transfer
+2026,2024-06-19 20:00:00,Case,Accessories,15.07,14,29.0,4.9,South,Cash
+2027,2024-06-20 00:00:00,Phone,Accessories,60.12,12,33.0,3.8,North,Bank Transfer
+2028,2024-06-20 04:00:00,Tablet,Electronics,12.89,11,40.0,4.5,West,PayPal
+2029,2024-06-20 08:00:00,Charger,Accessories,64.95,3,57.0,4.8,West,Bank Transfer
+2030,2024-06-20 12:00:00,Charger,Peripherals,$27.08,5,26.0,2.9,Central,PayPal
+2031,2024-06-20 16:00:00,Monitor,Peripherals,300.56,5,49.0,3.8,South,PayPal
+2032,2024-06-20 20:00:00,Keyboard,Accessories,61.51,14,32.0,4.4,South,Credit Card
+2033,2024-06-21 00:00:00,Laptop,Accessories,121.65,5,54.0,2.4,North,Credit Card
+2034,2024-06-21 04:00:00,Case,Electronics,450.73,8,30.0,2.0,West,PayPal
+2035,2024-06-21 08:00:00,Laptop,Accessories,24.11,9,22.0,4.8,North,Cash
+2036,2024-06-21 12:00:00,Phone,Electronics,84.41,13,28.0,3.9,West,Credit Card
+2037,2024-06-21 16:00:00,Keyboard,Electronics,16.68,9,27.0,1.9,North,PayPal
+2038,2024-06-21 20:00:00,Monitor,Peripherals,77.08,13,69.0,2.8,West,Bank Transfer
+2039,2024-06-22 00:00:00,Laptop,Peripherals,319.17,6,30.0,4.2,North,Bank Transfer
+2040,2024-06-22 04:00:00,Tablet,Peripherals,29.14,6,58.0,3.2,West,Cash
+2041,2024-06-22 08:00:00,,Peripherals,22.51,9,63.0,3.6,North,Bank Transfer
+2042,2024-06-22 12:00:00,Phone,Accessories,49.84,4,67.0,4.0,South,Bank Transfer
+2043,2024-06-22 16:00:00,Monitor,Peripherals,422.34,6,32.0,3.5,Central,PayPal
+2044,2024-06-22 20:00:00,Laptop,Accessories,118.04,4,59.0,3.2,North,Bank Transfer
+2045,2024-06-23 00:00:00,Case,Peripherals,22.09,11,24.0,4.0,Central,Bank Transfer
+2046,2024-06-23 04:00:00,Tablet,Accessories,233.94,1,57.0,3.9,South,Bank Transfer
+2047,2024-06-23 08:00:00,Tablet,Electronics,10.43,7,45.0,3.5,South,Bank Transfer
+2048,2024-06-23 12:00:00,Laptop,Accessories,462.46,14,49.0,2.4,West,PayPal
+2049,2024-06-23 16:00:00,Charger,Accessories,128.57,10,52.0,2.6,Central,Bank Transfer
+2050,2024-06-23 20:00:00,Laptop,Peripherals,318.48,11,32.0,4.9,East,Cash
+2051,2024-06-24 00:00:00,Phone,Accessories,10.51,12,65.0,1.4,West,Credit Card
+2052,2024-06-24 04:00:00,Laptop,Electronics,64.68,6,53.0,2.1,Central,Cash
+2053,2024-06-24 08:00:00,Tablet,Electronics,47.76,9,38.0,3.0,North,Credit Card
+2054,2024-06-24 12:00:00,Monitor,Peripherals,19.95,7,23.0,4.3,North,Cash
+2055,2024-06-24 16:00:00,Laptop,Electronics,14.94,13,18.0,1.7,South,Credit Card
+2056,2024-06-24 20:00:00,Charger,Accessories,90.66,7,21.0,2.1,East,Credit Card
+2057,2024-06-25 00:00:00,Keyboard,Electronics,99.26,2,28.0,,North,Credit Card
+2058,2024-06-25 04:00:00,Monitor,Peripherals,200.33,12,61.0,3.8,Central,Credit Card
+2059,2024-06-25 08:00:00,Case,Accessories,33.0,11,43.0,2.0,Central,PayPal
+2060,2024-06-25 12:00:00,Headphones,Peripherals,47.39,9,54.0,2.6,North,Cash
+2061,2024-06-25 16:00:00,Laptop,Accessories,13.7,10,40.0,,Central,Credit Card
+2062,2024-06-25 20:00:00,Charger,Electronics,254.88,9,46.0,,Central,Cash
+2063,2024-06-26 00:00:00,Monitor,Peripherals,58.53,6,38.0,2.6,South,Bank Transfer
+2064,2024-06-26 04:00:00,Charger,Peripherals,112.46,13,,1.6,East,Credit Card
+2065,2024-06-26 08:00:00,Case,Accessories,116.5,3,62.0,,South,Cash
+2066,2024-06-26 12:00:00,Tablet,Peripherals,234.89,1,62.0,4.9,East,PayPal
+2067,2024-06-26 16:00:00,Charger,Accessories,23.77,4,66.0,3.4,Central,Cash
+2068,2024-06-26 20:00:00,Monitor,Accessories,,14,44.0,4.9,East,Credit Card
+2069,2024-06-27 00:00:00,Charger,Accessories,53.25,14,56.0,4.4,Central,Bank Transfer
+2070,2024-06-27 04:00:00,Charger,Accessories,448.4,3,57.0,1.1,Central,Cash
+2071,2024-06-27 08:00:00,Charger,Electronics,23.7,14,30.0,3.6,South,Bank Transfer
+2072,2024-06-27 12:00:00,Phone,Accessories,176.17,12,40.0,2.1,South,PayPal
+2073,2024-06-27 16:00:00,Phone,Peripherals,77.5,1,33.0,,West,Cash
+2074,2024-06-27 20:00:00,Tablet,Electronics,73.54,3,47.0,2.1,North,Cash
+2075,2024-06-28 00:00:00,Laptop,Peripherals,57.63,14,21.0,2.4,West,PayPal
+2076,2024-06-28 04:00:00,Charger,Electronics,209.91,14,57.0,4.7,West,PayPal
+2077,2024-06-28 08:00:00,Case,Accessories,71.08,4,33.0,1.8,,PayPal
+2078,2024-06-28 12:00:00,Laptop,Electronics,11.89,13,48.0,4.5,Central,Credit Card
+2079,2024-06-28 16:00:00,Case,Electronics,184.84,13,59.0,1.1,Central,Credit Card
+2080,2024-06-28 20:00:00,Laptop,Peripherals,153.88,14,42.0,1.4,Central,Cash
+2081,2024-06-29 00:00:00,Tablet,Peripherals,98.21,8,61.0,4.4,North,Cash
+2082,2024-06-29 04:00:00,Charger,Accessories,17.66,9,29.0,3.5,East,Cash
+2083,2024-06-29 08:00:00,Charger,Electronics,20.63,3,43.0,4.0,East,Bank Transfer
+2084,2024-06-29 12:00:00,Headphones,Electronics,8.35,6,54.0,1.8,Central,PayPal
+2085,2024-06-29 16:00:00,Case,Electronics,86.52,10,65.0,3.1,West,Cash
+2086,2024-06-29 20:00:00,Laptop,Accessories,14.16,11,50.0,3.9,North,PayPal
+2087,2024-06-30 00:00:00,Laptop,Accessories,9.79,5,45.0,3.5,West,Credit Card
+2088,2024-06-30 04:00:00,Keyboard,Accessories,195.39,6,26.0,2.9,South,PayPal
+2089,2024-06-30 08:00:00,Keyboard,Accessories,117.7,4,29.0,4.8,East,Bank Transfer
+2090,2024-06-30 12:00:00,Phone,Accessories,39.13,10,22.0,3.7,East,Bank Transfer
+2091,2024-06-30 16:00:00,Headphones,Peripherals,,6,69.0,4.6,West,PayPal
+2092,2024-06-30 20:00:00,Monitor,Electronics,4.92,7,45.0,3.9,North,Bank Transfer
+2093,2024-07-01 00:00:00,Keyboard,,136.56,9,52.0,3.9,East,Bank Transfer
+2094,2024-07-01 04:00:00,Monitor,Electronics,27.31,10,22.0,1.3,West,Credit Card
+2095,2024-07-01 08:00:00,Phone,Electronics,75.97,7,51.0,2.4,North,Cash
+2096,2024-07-01 12:00:00,Phone,Electronics,4.53,6,63.0,4.4,West,Bank Transfer
+2097,2024-07-01 16:00:00,Phone,Electronics,145.12,1,51.0,1.9,North,Cash
+2098,2024-07-01 20:00:00,Case,Electronics,25.72,2,30.0,1.5,Central,PayPal
+2099,2024-07-02 00:00:00,Case,Electronics,13.79,1,56.0,2.3,North,PayPal
+2100,2024-07-02 04:00:00,Tablet,Peripherals,$38.88,9,59.0,1.9,South,Bank Transfer
+2101,2024-07-02 08:00:00,Tablet,Electronics,30.07,10,62.0,4.7,,PayPal
+2102,2024-07-02 12:00:00,Phone,Peripherals,159.86,10,65.0,4.5,West,Credit Card
+2103,2024-07-02 16:00:00,Headphones,Accessories,35.86,9,31.0,3.0,Central,Bank Transfer
+2104,2024-07-02 20:00:00,Laptop,Electronics,213.28,7,28.0,1.2,Central,Bank Transfer
+2105,2024-07-03 00:00:00,Case,Accessories,75.96,13,59.0,3.9,West,Bank Transfer
+2106,2024-07-03 04:00:00,Headphones,Accessories,133.54,2,55.0,3.5,West,PayPal
+2107,2024-07-03 08:00:00,Charger,Accessories,54.48,6,21.0,4.9,South,PayPal
+2108,2024-07-03 12:00:00,Case,Peripherals,194.82,11,50.0,3.2,West,Bank Transfer
+2109,2024-07-03 16:00:00,Case,Accessories,17.23,4,24.0,2.3,East,Cash
+2110,2024-07-03 20:00:00,Tablet,Accessories,61.17,1,,3.1,East,PayPal
+2111,2024-07-04 00:00:00,Laptop,,36.73,1,25.0,4.9,South,PayPal
+2112,2024-07-04 04:00:00,Laptop,Electronics,,12,54.0,3.8,North,Bank Transfer
+2113,2024-07-04 08:00:00,Keyboard,Electronics,244.46,5,68.0,3.7,North,Cash
+2114,2024-07-04 12:00:00,Monitor,Peripherals,54.62,12,27.0,2.0,East,Bank Transfer
+2115,2024-07-04 16:00:00,Monitor,Peripherals,15.01,2,60.0,4.0,West,PayPal
+2116,2024-07-04 20:00:00,Monitor,Electronics,83.69,4,32.0,4.0,South,Bank Transfer
+2117,2024-07-05 00:00:00,Monitor,Peripherals,10.33,1,55.0,2.3,North,Bank Transfer
+2118,2024-07-05 04:00:00,Charger,Electronics,277.59,4,32.0,2.9,North,Bank Transfer
+2119,2024-07-05 08:00:00,Charger,Accessories,34.02,11,22.0,2.2,Central,Cash
+2120,2024-07-05 12:00:00,Case,Accessories,52.95,6,46.0,2.0,East,Bank Transfer
+2121,2024-07-05 16:00:00,Phone,Peripherals,27.63,10,36.0,1.1,West,PayPal
+2122,2024-07-05 20:00:00,Tablet,Electronics,22.16,4,68.0,2.1,South,Bank Transfer
+2123,2024-07-06 00:00:00,Tablet,Electronics,114.12,1,27.0,3.2,North,Cash
+2124,2024-07-06 04:00:00,Monitor,Peripherals,46.59,7,29.0,1.0,Central,Credit Card
+2125,2024-07-06 08:00:00,Case,Electronics,56.97,14,21.0,2.1,East,Cash
+2126,2024-07-06 12:00:00,Keyboard,Accessories,20.01,2,48.0,4.5,East,Bank Transfer
+2127,2024-07-06 16:00:00,Headphones,Peripherals,128.52,9,35.0,3.4,South,Credit Card
+2128,2024-07-06 20:00:00,Phone,Peripherals,142.28,13,33.0,3.4,North,Bank Transfer
+2129,2024-07-07 00:00:00,Case,Electronics,44.3,3,57.0,2.6,South,Cash
+2130,2024-07-07 04:00:00,Phone,Peripherals,194.01,8,53.0,3.7,South,Credit Card
+2131,2024-07-07 08:00:00,Phone,Electronics,49.2,13,42.0,1.8,Central,Credit Card
+2132,2024-07-07 12:00:00,Phone,Electronics,,8,40.0,4.3,East,Bank Transfer
+2133,2024-07-07 16:00:00,Case,Electronics,10.77,3,29.0,1.5,West,Bank Transfer
+2134,2024-07-07 20:00:00,Monitor,Electronics,77.74,4,51.0,3.6,East,Cash
+2135,2024-07-08 00:00:00,Tablet,Electronics,41.62,2,53.0,2.4,East,Bank Transfer
+2136,2024-07-08 04:00:00,Tablet,Peripherals,63.79,4,54.0,4.0,Central,Credit Card
+2137,2024-07-08 08:00:00,Monitor,Accessories,60.99,11,20.0,3.2,West,PayPal
+2138,2024-07-08 12:00:00,Phone,Accessories,61.91,11,26.0,2.8,North,PayPal
+2139,2024-07-08 16:00:00,Headphones,Peripherals,101.06,11,35.0,,West,Cash
+2140,2024-07-08 20:00:00,Laptop,Peripherals,31.03,14,60.0,,North,Bank Transfer
+2141,2024-07-09 00:00:00,Case,Accessories,,9,52.0,4.9,West,Cash
+2142,2024-07-09 04:00:00,Laptop,Accessories,187.27,2,51.0,4.3,South,PayPal
+2143,2024-07-09 08:00:00,Keyboard,Accessories,13.33,12,58.0,1.2,West,PayPal
+2144,2024-07-09 12:00:00,Monitor,Accessories,25.01,12,31.0,,Central,Bank Transfer
+2145,2024-07-09 16:00:00,Headphones,Accessories,26.09,13,21.0,4.7,North,Credit Card
+2146,2024-07-09 20:00:00,Case,,18.32,3,46.0,3.0,East,Bank Transfer
+2147,2024-07-10 00:00:00,Monitor,Peripherals,33.96,11,58.0,3.6,Central,PayPal
+2148,2024-07-10 04:00:00,Phone,Electronics,,11,62.0,4.7,North,Credit Card
+2149,2024-07-10 08:00:00,Tablet,Accessories,,4,67.0,4.5,North,Cash
+2150,2024-07-10 12:00:00,Laptop,,60.71,5,32.0,3.0,East,PayPal
+2151,2024-07-10 16:00:00,Charger,Accessories,39.48,1,45.0,2.8,South,Cash
+2152,2024-07-10 20:00:00,Charger,Electronics,121.87,7,59.0,,Central,Credit Card
+2153,2024-07-11 00:00:00,Headphones,Electronics,5.13,14,33.0,3.9,East,Cash
+2154,2024-07-11 04:00:00,Phone,Accessories,19.01,10,29.0,,East,PayPal
+2155,2024-07-11 08:00:00,Keyboard,Electronics,5.36,7,69.0,2.0,South,Bank Transfer
+2156,2024-07-11 12:00:00,Laptop,Electronics,18.81,9,22.0,2.4,Central,Cash
+2157,2024-07-11 16:00:00,Phone,Accessories,25.36,4,51.0,,East,PayPal
+2158,2024-07-11 20:00:00,Laptop,Electronics,239.29,14,59.0,3.8,South,PayPal
+2159,2024-07-12 00:00:00,Headphones,Peripherals,,14,18.0,,Central,Credit Card
+2160,2024-07-12 04:00:00,Headphones,Peripherals,35.99,6,56.0,2.9,West,PayPal
+2161,2024-07-12 08:00:00,Keyboard,Peripherals,101.45,11,49.0,2.6,North,Bank Transfer
+2162,2024-07-12 12:00:00,Charger,Peripherals,82.33,2,43.0,4.6,South,Bank Transfer
+2163,2024-07-12 16:00:00,Phone,Accessories,235.51,12,,1.1,North,Cash
+2164,2024-07-12 20:00:00,Case,Accessories,64.14,12,65.0,4.1,West,Cash
+2165,2024-07-13 00:00:00,Charger,Accessories,79.38,14,44.0,4.6,East,Cash
+2166,2024-07-13 04:00:00,Phone,Peripherals,8.68,4,41.0,2.8,East,Cash
+2167,2024-07-13 08:00:00,Charger,Peripherals,20.32,2,52.0,3.2,Central,Bank Transfer
+2168,2024-07-13 12:00:00,Case,Electronics,9.18,10,63.0,4.8,South,Credit Card
+2169,2024-07-13 16:00:00,Tablet,Electronics,96.8,5,59.0,1.8,South,Cash
+2170,2024-07-13 20:00:00,Tablet,Peripherals,77.38,7,56.0,3.1,Central,Credit Card
+2171,2024-07-14 00:00:00,Keyboard,Peripherals,10437.9,13,43.0,,North,PayPal
+2172,2024-07-14 04:00:00,Tablet,Peripherals,22.61,1,66.0,,East,PayPal
+2173,2024-07-14 08:00:00,Tablet,Peripherals,20.64,10,55.0,4.3,East,Cash
+2174,2024-07-14 12:00:00,Monitor,Electronics,67.32,10,40.0,4.6,South,PayPal
+2175,2024-07-14 16:00:00,Laptop,Peripherals,27.96,7,39.0,4.1,South,Credit Card
+2176,2024-07-14 20:00:00,Monitor,Electronics,19.68,10,21.0,1.8,Central,Credit Card
+2177,2024-07-15 00:00:00,Monitor,Peripherals,32.84,13,66.0,1.3,West,PayPal
+2178,2024-07-15 04:00:00,Keyboard,Peripherals,28.2,6,26.0,3.4,North,Cash
+2179,2024-07-15 08:00:00,Monitor,Peripherals,22.95,6,21.0,1.2,West,Credit Card
+2180,2024-07-15 12:00:00,Tablet,Electronics,16.03,12,24.0,3.7,West,Credit Card
+2181,2024-07-15 16:00:00,Case,Electronics,85.51,8,40.0,,South,Bank Transfer
+2182,2024-07-15 20:00:00,Keyboard,Accessories,258.8,8,19.0,3.7,South,Cash
+2183,2024-07-16 00:00:00,Keyboard,Peripherals,52.51,6,66.0,3.4,,Bank Transfer
+2184,2024-07-16 04:00:00,Headphones,Accessories,68.2,3,41.0,2.7,West,PayPal
+2185,2024-07-16 08:00:00,Keyboard,Accessories,93.35,5,57.0,1.8,North,PayPal
+2186,2024-07-16 12:00:00,Headphones,Electronics,78.77,2,48.0,2.2,South,Bank Transfer
+2187,2024-07-16 16:00:00,Keyboard,Electronics,23.41,14,64.0,3.1,East,Cash
+2188,2024-07-16 20:00:00,Laptop,Accessories,304.86,5,48.0,3.6,North,Credit Card
+2189,2024-07-17 00:00:00,Tablet,Peripherals,25.6,14,64.0,4.1,East,PayPal
+2190,2024-07-17 04:00:00,Keyboard,Electronics,104.39,9,57.0,4.1,North,Cash
+2191,2024-07-17 08:00:00,Tablet,Peripherals,92.78,10,65.0,4.9,South,Cash
+2192,2024-07-17 12:00:00,Tablet,Peripherals,7.7,1,68.0,2.1,Central,PayPal
+2193,2024-07-17 16:00:00,Charger,Accessories,38.14,10,60.0,1.3,South,PayPal
+2194,2024-07-17 20:00:00,Keyboard,Accessories,57.78,5,51.0,2.4,West,Cash
+2195,2024-07-18 00:00:00,Phone,Accessories,62.37,12,41.0,4.0,West,Credit Card
+2196,2024-07-18 04:00:00,Charger,Accessories,73.8,6,66.0,2.8,North,Bank Transfer
+2197,2024-07-18 08:00:00,Phone,Electronics,116.47,14,43.0,4.3,West,PayPal
+2198,2024-07-18 12:00:00,Tablet,Electronics,54.19,11,33.0,,South,Bank Transfer
+2199,2024-07-18 16:00:00,Tablet,Accessories,77.84,7,64.0,4.7,East,Cash
+2200,2024-07-18 20:00:00,Charger,Electronics,52.2,9,30.0,4.8,South,Bank Transfer
+2201,2024-07-19 00:00:00,Charger,Accessories,19.74,6,32.0,1.3,North,Credit Card
+2202,2024-07-19 04:00:00,Phone,Peripherals,56.4,5,44.0,2.8,West,Cash
+2203,2024-07-19 08:00:00,Headphones,Peripherals,115.48,12,21.0,3.4,East,Credit Card
+2204,2024-07-19 12:00:00,Phone,Peripherals,165.47,7,33.0,2.0,Central,Cash
+2205,2024-07-19 16:00:00,Charger,Accessories,93.44,13,47.0,2.6,East,Credit Card
+2206,2024-07-19 20:00:00,Case,Peripherals,207.34,1,61.0,3.7,East,Cash
+2207,2024-07-20 00:00:00,Charger,Electronics,83.0,11,47.0,1.9,South,Credit Card
+2208,2024-07-20 04:00:00,Case,Peripherals,6604.76,14,53.0,3.4,Central,Cash
+2209,2024-07-20 08:00:00,Laptop,Peripherals,139.41,5,20.0,3.8,North,Credit Card
+2210,2024-07-20 12:00:00,Charger,Peripherals,43.67,2,39.0,1.4,North,Cash
+2211,2024-07-20 16:00:00,Laptop,Electronics,112.84,4,66.0,3.0,East,Credit Card
+2212,2024-07-20 20:00:00,,Accessories,21.31,7,39.0,2.1,East,PayPal
+2213,2024-07-21 00:00:00,Phone,Electronics,77.46,5,67.0,3.9,West,Bank Transfer
+2214,2024-07-21 04:00:00,Case,Accessories,97.22,12,67.0,1.8,Central,Cash
+2215,2024-07-21 08:00:00,Phone,Accessories,156.19,6,66.0,4.6,East,Credit Card
+2216,2024-07-21 12:00:00,Laptop,Peripherals,124.06,2,29.0,2.7,West,PayPal
+2217,2024-07-21 16:00:00,Case,Accessories,158.24,3,38.0,1.8,Central,Cash
+2218,2024-07-21 20:00:00,Phone,Electronics,49.43,7,21.0,,North,Cash
+2219,2024-07-22 00:00:00,Charger,Electronics,$38.65,11,48.0,2.6,West,Cash
+2220,2024-07-22 04:00:00,Tablet,Accessories,41.48,2,61.0,2.7,Central,Bank Transfer
+2221,2024-07-22 08:00:00,Laptop,Peripherals,,12,48.0,3.3,West,Credit Card
+2222,2024-07-22 12:00:00,Phone,Peripherals,8.95,6,40.0,3.1,East,Credit Card
+2223,2024-07-22 16:00:00,Laptop,Electronics,206.8,5,37.0,1.6,South,Cash
+2224,2024-07-22 20:00:00,Monitor,,57.05,10,32.0,1.3,North,Cash
+2225,2024-07-23 00:00:00,Laptop,Accessories,36.05,1,40.0,3.9,East,Cash
+2226,2024-07-23 04:00:00,Case,Accessories,4.35,12,45.0,3.2,East,PayPal
+2227,2024-07-23 08:00:00,Monitor,Electronics,52.62,11,33.0,2.4,Central,Cash
+2228,2024-07-23 12:00:00,Keyboard,Accessories,44.77,10,54.0,4.2,West,Bank Transfer
+2229,2024-07-23 16:00:00,Case,Electronics,22.26,11,38.0,2.6,North,Credit Card
+2230,2024-07-23 20:00:00,Tablet,Accessories,27.85,4,,4.2,East,Bank Transfer
+2231,2024-07-24 00:00:00,Monitor,Electronics,53.16,11,34.0,2.2,Central,Cash
+2232,2024-07-24 04:00:00,Keyboard,Peripherals,30.32,2,67.0,1.3,North,PayPal
+2233,2024-07-24 08:00:00,Charger,Accessories,96.73,4,54.0,4.7,West,Cash
+2234,2024-07-24 12:00:00,Laptop,Accessories,25.82,1,30.0,2.6,East,Cash
+2235,2024-07-24 16:00:00,,Electronics,63.73,2,36.0,4.2,East,Cash
+2236,2024-07-24 20:00:00,Headphones,Electronics,177.69,13,47.0,2.1,East,Cash
+2237,2024-07-25 00:00:00,Laptop,Accessories,52.64,8,62.0,3.6,North,Cash
+2238,2024-07-25 04:00:00,Keyboard,Electronics,77.94,6,35.0,4.5,North,Credit Card
+2239,2024-07-25 08:00:00,Laptop,Accessories,73.16,2,31.0,1.2,North,Bank Transfer
+2240,2024-07-25 12:00:00,Tablet,Peripherals,55.04,12,53.0,4.3,North,PayPal
+2241,2024-07-25 16:00:00,Charger,Electronics,51.06,6,53.0,3.3,Central,Cash
+2242,2024-07-25 20:00:00,Headphones,Accessories,30.83,10,37.0,3.4,South,PayPal
+2243,2024-07-26 00:00:00,Monitor,Peripherals,63.5,9,69.0,3.1,Central,Credit Card
+2244,2024-07-26 04:00:00,Monitor,Peripherals,41.13,7,36.0,4.5,East,Bank Transfer
+2245,2024-07-26 08:00:00,Monitor,Accessories,256.23,9,62.0,1.2,Central,Cash
+2246,2024-07-26 12:00:00,,Electronics,122.87,5,61.0,2.0,West,Credit Card
+2247,2024-07-26 16:00:00,Case,Accessories,,7,24.0,4.5,North,Credit Card
+2248,2024-07-26 20:00:00,Case,Peripherals,13.5,11,61.0,4.0,West,Bank Transfer
+2249,2024-07-27 00:00:00,Phone,Accessories,47.92,14,21.0,1.1,West,Cash
+2250,2024-07-27 04:00:00,Headphones,Electronics,36.77,7,51.0,3.1,East,Bank Transfer
+2251,2024-07-27 08:00:00,Monitor,Peripherals,45.46,12,19.0,,North,Bank Transfer
+2252,2024-07-27 12:00:00,Case,,104.71,12,22.0,2.6,West,PayPal
+2253,2024-07-27 16:00:00,Keyboard,Electronics,74.87,3,27.0,2.2,East,PayPal
+2254,2024-07-27 20:00:00,Phone,Peripherals,74.12,7,49.0,3.7,North,Bank Transfer
+2255,2024-07-28 00:00:00,Charger,Electronics,231.87,1,59.0,1.8,South,PayPal
+2256,2024-07-28 04:00:00,Phone,Peripherals,13.61,9,58.0,4.2,East,Credit Card
+2257,2024-07-28 08:00:00,Case,Accessories,60.58,10,30.0,4.2,Central,Bank Transfer
+2258,2024-07-28 12:00:00,Tablet,Electronics,30.6,13,56.0,2.7,North,Cash
+2259,2024-07-28 16:00:00,Keyboard,,,6,22.0,2.1,West,Cash
+2260,2024-07-28 20:00:00,Tablet,Electronics,5.99,5,27.0,2.1,West,Credit Card
+2261,2024-07-29 00:00:00,Monitor,Electronics,6.26,7,27.0,2.9,Central,Cash
+2262,2024-07-29 04:00:00,Tablet,Accessories,10108.86,5,55.0,3.9,Central,Cash
+2263,2024-07-29 08:00:00,Monitor,Electronics,168.39,10,44.0,2.4,West,Bank Transfer
+2264,2024-07-29 12:00:00,Monitor,Peripherals,118.3,5,68.0,3.4,North,Credit Card
+2265,2024-07-29 16:00:00,Case,Peripherals,24.51,11,38.0,2.5,East,Bank Transfer
+2266,2024-07-29 20:00:00,Tablet,Peripherals,246.27,10,25.0,2.2,Central,Credit Card
+2267,2024-07-30 00:00:00,Monitor,Peripherals,15.94,11,18.0,,Central,Bank Transfer
+2268,2024-07-30 04:00:00,Headphones,Accessories,201.84,7,45.0,1.0,Central,Bank Transfer
+2269,2024-07-30 08:00:00,Charger,Electronics,18.19,10,66.0,1.9,South,PayPal
+2270,2024-07-30 12:00:00,Phone,Accessories,38.4,7,56.0,2.6,North,Cash
+2271,2024-07-30 16:00:00,Phone,Electronics,103.47,13,31.0,4.4,North,Credit Card
+2272,2024-07-30 20:00:00,Case,Electronics,12.6,11,38.0,4.2,North,Cash
+2273,2024-07-31 00:00:00,Tablet,Electronics,237.23,3,47.0,2.1,North,PayPal
+2274,2024-07-31 04:00:00,Tablet,Accessories,38.17,3,38.0,2.0,North,Credit Card
+2275,2024-07-31 08:00:00,Monitor,Electronics,62.63,10,66.0,,West,PayPal
+2276,2024-07-31 12:00:00,Keyboard,Accessories,174.55,12,,2.4,Central,Cash
+2277,2024-07-31 16:00:00,Laptop,Peripherals,24.7,13,34.0,3.0,West,Bank Transfer
+2278,2024-07-31 20:00:00,Monitor,Peripherals,157.72,3,22.0,2.8,South,PayPal
+2279,2024-08-01 00:00:00,Charger,Electronics,281.61,6,48.0,1.9,East,PayPal
+2280,2024-08-01 04:00:00,Headphones,Accessories,28.34,12,69.0,1.5,Central,Bank Transfer
+2281,2024-08-01 08:00:00,Phone,Peripherals,214.73,6,57.0,1.1,South,Cash
+2282,2024-08-01 12:00:00,Monitor,Accessories,9.39,13,55.0,1.6,West,PayPal
+2283,2024-08-01 16:00:00,Laptop,Accessories,,13,60.0,3.8,East,Cash
+2284,2024-08-01 20:00:00,Laptop,Electronics,15.98,3,36.0,2.0,South,Bank Transfer
+2285,2024-08-02 00:00:00,Monitor,Peripherals,140.13,3,53.0,2.9,East,Credit Card
+2286,2024-08-02 04:00:00,Case,Electronics,129.08,8,67.0,,South,PayPal
+2287,2024-08-02 08:00:00,Phone,Electronics,435.89,8,50.0,4.5,West,Cash
+2288,2024-08-02 12:00:00,Case,Peripherals,226.17,7,30.0,4.6,East,Bank Transfer
+2289,2024-08-02 16:00:00,Headphones,Peripherals,46.26,10,31.0,4.0,South,Bank Transfer
+2290,2024-08-02 20:00:00,Laptop,Accessories,18.51,4,50.0,1.1,West,PayPal
+2291,2024-08-03 00:00:00,Laptop,Peripherals,96.13,4,46.0,3.3,Central,Credit Card
+2292,2024-08-03 04:00:00,Charger,Accessories,51.38,3,60.0,4.1,West,PayPal
+2293,2024-08-03 08:00:00,Headphones,Accessories,257.53,5,66.0,1.1,West,Cash
+2294,2024-08-03 12:00:00,Laptop,Accessories,6.26,3,53.0,3.2,Central,Bank Transfer
+2295,2024-08-03 16:00:00,Headphones,Peripherals,486.9,13,61.0,4.4,West,Credit Card
+2296,2024-08-03 20:00:00,Phone,Electronics,92.94,8,27.0,2.9,Central,Cash
+2297,2024-08-04 00:00:00,Tablet,Accessories,24.22,7,48.0,1.0,Central,PayPal
+2298,2024-08-04 04:00:00,Laptop,Electronics,113.75,13,23.0,1.0,Central,Bank Transfer
+2299,2024-08-04 08:00:00,Charger,Electronics,199.82,3,18.0,2.7,South,PayPal
+2300,2024-08-04 12:00:00,Phone,Peripherals,61.21,9,24.0,1.6,East,Credit Card
+2301,2024-08-04 16:00:00,Monitor,Electronics,9.35,12,44.0,3.7,South,Credit Card
+2302,2024-08-04 20:00:00,Headphones,Electronics,40.7,14,38.0,3.8,Central,Credit Card
+2303,2024-08-05 00:00:00,Monitor,Peripherals,154.38,13,45.0,1.7,East,Credit Card
+2304,2024-08-05 04:00:00,Case,Accessories,89.72,5,33.0,4.6,East,Credit Card
+2305,2024-08-05 08:00:00,Phone,Electronics,46.69,9,63.0,2.8,Central,PayPal
+2306,2024-08-05 12:00:00,Monitor,Peripherals,202.01,7,40.0,1.6,East,Credit Card
+2307,2024-08-05 16:00:00,Keyboard,Electronics,114.35,7,69.0,4.1,East,Credit Card
+2308,2024-08-05 20:00:00,Keyboard,Electronics,123.51,6,37.0,4.2,,Bank Transfer
+2309,2024-08-06 00:00:00,Laptop,Accessories,36.21,2,55.0,3.6,East,Credit Card
+2310,2024-08-06 04:00:00,Headphones,Electronics,32.87,9,42.0,4.4,Central,Bank Transfer
+2311,2024-08-06 08:00:00,Tablet,Peripherals,9.97,6,45.0,3.9,North,Bank Transfer
+2312,2024-08-06 12:00:00,Phone,Electronics,42.12,8,22.0,4.5,North,Bank Transfer
+2313,2024-08-06 16:00:00,Laptop,Accessories,139.13,1,38.0,2.7,North,PayPal
+2314,2024-08-06 20:00:00,Charger,Accessories,,5,35.0,4.0,Central,PayPal
+2315,2024-08-07 00:00:00,Case,Peripherals,85.25,12,64.0,5.0,North,Cash
+2316,2024-08-07 04:00:00,Headphones,Accessories,165.87,1,23.0,3.9,South,Cash
+2317,2024-08-07 08:00:00,Phone,Electronics,79.27,10,46.0,1.5,Central,Bank Transfer
+2318,2024-08-07 12:00:00,Keyboard,Accessories,87.4,11,36.0,3.1,Central,PayPal
+2319,2024-08-07 16:00:00,Phone,Peripherals,14.04,14,50.0,3.3,Central,Credit Card
+2320,2024-08-07 20:00:00,Tablet,Accessories,39.54,8,18.0,,East,Cash
+2321,2024-08-08 00:00:00,Keyboard,Accessories,306.93,8,62.0,4.9,East,PayPal
+2322,2024-08-08 04:00:00,Tablet,Accessories,60.57,1,20.0,1.7,East,Credit Card
+2323,2024-08-08 08:00:00,Charger,Peripherals,363.85,9,59.0,1.7,West,Credit Card
+2324,2024-08-08 12:00:00,Case,Accessories,26.49,2,38.0,4.7,South,PayPal
+2325,2024-08-08 16:00:00,,Accessories,68.99,12,52.0,2.9,Central,Cash
+2326,2024-08-08 20:00:00,Laptop,Electronics,37.24,9,58.0,1.3,Central,PayPal
+2327,2024-08-09 00:00:00,Laptop,Peripherals,98.69,1,57.0,3.4,East,Cash
+2328,2024-08-09 04:00:00,Charger,Accessories,133.62,12,20.0,3.4,Central,Bank Transfer
+2329,2024-08-09 08:00:00,Case,,99.73,10,42.0,1.3,Central,PayPal
+2330,2024-08-09 12:00:00,Charger,Accessories,154.76,14,62.0,4.9,North,PayPal
+2331,2024-08-09 16:00:00,Case,Accessories,53.88,14,55.0,3.2,Central,Cash
+2332,2024-08-09 20:00:00,Case,Accessories,45.13,9,62.0,3.2,West,Cash
+2333,2024-08-10 00:00:00,Monitor,Electronics,9.41,4,37.0,3.1,East,PayPal
+2334,2024-08-10 04:00:00,Keyboard,Electronics,103.38,9,69.0,3.4,South,Credit Card
+2335,2024-08-10 08:00:00,Headphones,Electronics,64.86,7,61.0,2.1,South,Credit Card
+2336,2024-08-10 12:00:00,Case,Peripherals,51.01,11,62.0,2.1,North,Credit Card
+2337,2024-08-10 16:00:00,Tablet,Peripherals,45.11,6,51.0,3.0,South,Bank Transfer
+2338,2024-08-10 20:00:00,Case,Electronics,52.62,5,38.0,4.2,South,Bank Transfer
+2339,2024-08-11 00:00:00,Case,Peripherals,43.11,11,65.0,1.2,East,Cash
+2340,2024-08-11 04:00:00,Case,Accessories,32.2,9,40.0,3.4,East,Bank Transfer
+2341,2024-08-11 08:00:00,Monitor,Accessories,69.38,2,23.0,4.2,West,Credit Card
+2342,2024-08-11 12:00:00,Keyboard,Accessories,88.6,14,68.0,1.6,North,PayPal
+2343,2024-08-11 16:00:00,Monitor,Electronics,25.27,13,30.0,1.1,South,Bank Transfer
+2344,2024-08-11 20:00:00,Laptop,Peripherals,36.57,11,66.0,2.3,West,Bank Transfer
+2345,2024-08-12 00:00:00,Monitor,Electronics,44.5,14,40.0,3.4,North,Credit Card
+2346,2024-08-12 04:00:00,Tablet,Peripherals,54.86,12,26.0,1.6,South,Bank Transfer
+2347,2024-08-12 08:00:00,Tablet,Accessories,48.03,2,34.0,2.7,South,Cash
+2348,2024-08-12 12:00:00,Monitor,Electronics,105.61,11,19.0,3.2,East,PayPal
+2349,2024-08-12 16:00:00,Keyboard,Peripherals,10.46,12,36.0,3.4,Central,Credit Card
+2350,2024-08-12 20:00:00,Charger,Peripherals,12.49,9,36.0,2.1,North,Cash
+2351,2024-08-13 00:00:00,Headphones,Accessories,66.26,12,24.0,2.6,South,Credit Card
+2352,2024-08-13 04:00:00,Keyboard,Electronics,29.88,3,59.0,4.1,North,Cash
+2353,2024-08-13 08:00:00,Monitor,Electronics,132.19,8,59.0,4.8,West,PayPal
+2354,2024-08-13 12:00:00,Case,Electronics,175.88,11,37.0,4.4,West,PayPal
+2355,2024-08-13 16:00:00,Phone,Accessories,68.98,9,26.0,3.3,Central,Cash
+2356,2024-08-13 20:00:00,Headphones,Electronics,18.69,8,34.0,2.6,South,Cash
+2357,2024-08-14 00:00:00,Headphones,Accessories,156.74,4,44.0,2.3,East,Cash
+2358,2024-08-14 04:00:00,Tablet,Accessories,66.61,12,64.0,1.5,South,Cash
+2359,2024-08-14 08:00:00,Headphones,,12.34,1,19.0,1.4,North,Cash
+2360,2024-08-14 12:00:00,Monitor,Peripherals,13.48,4,53.0,3.8,West,Cash
+2361,2024-08-14 16:00:00,Case,Electronics,248.87,14,36.0,2.0,North,PayPal
+2362,2024-08-14 20:00:00,Case,Electronics,210.85,9,34.0,2.0,Central,Cash
+2363,2024-08-15 00:00:00,Laptop,Accessories,4.41,2,22.0,5.0,West,Bank Transfer
+2364,2024-08-15 04:00:00,Case,Accessories,14.04,3,56.0,1.8,East,PayPal
+2365,2024-08-15 08:00:00,Keyboard,Electronics,170.86,10,35.0,1.6,West,Credit Card
+2366,2024-08-15 12:00:00,Case,Accessories,53.6,8,24.0,1.4,South,PayPal
+2367,2024-08-15 16:00:00,Tablet,Electronics,110.15,6,34.0,3.3,South,Credit Card
+2368,2024-08-15 20:00:00,Case,Peripherals,51.32,8,56.0,3.5,West,Credit Card
+2369,2024-08-16 00:00:00,Laptop,Accessories,105.06,7,53.0,2.5,Central,Bank Transfer
+2370,2024-08-16 04:00:00,Phone,Electronics,54.92,14,57.0,3.1,,Cash
+2371,2024-08-16 08:00:00,Monitor,Accessories,35.25,13,62.0,4.2,South,Cash
+2372,2024-08-16 12:00:00,Tablet,Electronics,157.39,13,21.0,4.3,East,PayPal
+2373,2024-08-16 16:00:00,Keyboard,Electronics,66.82,5,55.0,4.8,West,Cash
+2374,2024-08-16 20:00:00,Phone,Accessories,104.84,9,42.0,4.3,South,Bank Transfer
+2375,2024-08-17 00:00:00,Tablet,Peripherals,63.91,4,,3.3,Central,PayPal
+2376,2024-08-17 04:00:00,Charger,Electronics,33.57,6,47.0,1.7,North,PayPal
+2377,2024-08-17 08:00:00,Headphones,Electronics,272.7,2,29.0,1.4,West,PayPal
+2378,2024-08-17 12:00:00,Charger,Electronics,77.86,2,21.0,1.2,East,Cash
+2379,2024-08-17 16:00:00,Case,Peripherals,38.28,2,41.0,3.7,South,Cash
+2380,2024-08-17 20:00:00,Phone,Peripherals,196.04,10,46.0,4.2,Central,Cash
+2381,2024-08-18 00:00:00,Case,Accessories,14.57,7,26.0,3.0,West,PayPal
+2382,2024-08-18 04:00:00,Headphones,,510.96,13,21.0,1.2,Central,PayPal
+2383,2024-08-18 08:00:00,Tablet,Accessories,45.64,2,68.0,3.1,Central,Credit Card
+2384,2024-08-18 12:00:00,Headphones,Accessories,15.36,12,41.0,4.7,East,Credit Card
+2385,2024-08-18 16:00:00,Laptop,Peripherals,367.21,13,31.0,3.4,West,Cash
+2386,2024-08-18 20:00:00,Headphones,Accessories,34.36,2,22.0,4.2,South,PayPal
+2387,2024-08-19 00:00:00,Laptop,Peripherals,69.63,9,35.0,4.2,East,Cash
+2388,2024-08-19 04:00:00,Headphones,Accessories,$111.91,7,59.0,4.7,South,Cash
+2389,2024-08-19 08:00:00,Monitor,Peripherals,178.43,11,36.0,4.1,North,Credit Card
+2390,2024-08-19 12:00:00,Laptop,Peripherals,73.68,3,29.0,4.0,Central,Bank Transfer
+2391,2024-08-19 16:00:00,Phone,Accessories,28.58,3,35.0,1.9,,Cash
+2392,2024-08-19 20:00:00,Case,Electronics,67.96,7,34.0,1.2,Central,Bank Transfer
+2393,2024-08-20 00:00:00,Keyboard,Accessories,35.9,5,47.0,3.1,East,Bank Transfer
+2394,2024-08-20 04:00:00,Case,,70.04,10,41.0,1.5,South,PayPal
+2395,2024-08-20 08:00:00,Charger,Electronics,278.15,14,28.0,4.8,South,PayPal
+2396,2024-08-20 12:00:00,Case,Accessories,116.27,14,52.0,2.2,East,Cash
+2397,2024-08-20 16:00:00,Tablet,Accessories,$67.13,6,40.0,4.4,West,Credit Card
+2398,2024-08-20 20:00:00,Monitor,Accessories,114.26,13,34.0,2.6,North,Credit Card
+2399,2024-08-21 00:00:00,Headphones,Electronics,122.74,12,18.0,2.3,North,Cash
+2400,2024-08-21 04:00:00,Charger,Peripherals,18.58,8,32.0,4.7,South,Cash
+2401,2024-08-21 08:00:00,Tablet,Accessories,56.92,9,49.0,2.5,South,Credit Card
+2402,2024-08-21 12:00:00,Tablet,Accessories,708.06,1,26.0,2.6,South,Bank Transfer
+2403,2024-08-21 16:00:00,Laptop,Accessories,183.61,3,32.0,1.4,East,Cash
+2404,2024-08-21 20:00:00,Case,Accessories,33.0,11,45.0,3.7,West,Bank Transfer
+2405,2024-08-22 00:00:00,Phone,Accessories,29.87,7,41.0,2.2,North,Cash
+2406,2024-08-22 04:00:00,Keyboard,Peripherals,28.89,6,52.0,3.3,Central,Cash
+2407,2024-08-22 08:00:00,Phone,Peripherals,129.84,7,39.0,3.4,East,Bank Transfer
+2408,2024-08-22 12:00:00,Charger,Accessories,272.5,8,44.0,3.9,North,Bank Transfer
+2409,2024-08-22 16:00:00,Monitor,Electronics,97.73,6,36.0,4.0,West,Credit Card
+2410,2024-08-22 20:00:00,Phone,Peripherals,63.89,3,62.0,3.1,East,Cash
+2411,2024-08-23 00:00:00,Headphones,Electronics,35.02,2,29.0,2.3,North,PayPal
+2412,2024-08-23 04:00:00,Phone,Peripherals,75.9,12,37.0,4.3,East,PayPal
+2413,2024-08-23 08:00:00,Charger,Accessories,24.04,7,18.0,2.2,North,Cash
+2414,2024-08-23 12:00:00,Keyboard,,7.88,12,38.0,3.0,North,Cash
+2415,2024-08-23 16:00:00,Phone,Accessories,280.57,12,66.0,2.6,West,Cash
+2416,2024-08-23 20:00:00,Headphones,Peripherals,19.97,12,62.0,4.4,Central,Bank Transfer
+2417,2024-08-24 00:00:00,Laptop,Accessories,39.46,11,18.0,2.7,,PayPal
+2418,2024-08-24 04:00:00,Monitor,Accessories,105.25,1,27.0,2.5,North,PayPal
+2419,2024-08-24 08:00:00,Charger,Accessories,229.17,3,64.0,3.8,East,PayPal
+2420,2024-08-24 12:00:00,Laptop,Accessories,70.61,12,49.0,3.4,West,Cash
+2421,2024-08-24 16:00:00,Laptop,Electronics,16.55,11,56.0,1.4,Central,Bank Transfer
+2422,2024-08-24 20:00:00,,Accessories,40.39,4,39.0,3.0,North,Cash
+2423,2024-08-25 00:00:00,,Electronics,27.7,13,35.0,3.9,West,Credit Card
+2424,2024-08-25 04:00:00,Monitor,Electronics,52.55,14,65.0,5.0,West,Credit Card
+2425,2024-08-25 08:00:00,Keyboard,Accessories,187.16,1,63.0,3.5,West,PayPal
+2426,2024-08-25 12:00:00,Case,Electronics,4.32,5,49.0,2.5,West,Cash
+2427,2024-08-25 16:00:00,Monitor,Peripherals,36.18,10,44.0,1.9,East,Credit Card
+2428,2024-08-25 20:00:00,Tablet,Accessories,33.65,3,45.0,4.5,Central,Credit Card
+2429,2024-08-26 00:00:00,Case,Electronics,15.54,2,35.0,4.3,Central,Cash
+2430,2024-08-26 04:00:00,Monitor,Accessories,98.05,3,56.0,1.9,North,Bank Transfer
+2431,2024-08-26 08:00:00,Laptop,Accessories,13.26,8,66.0,1.8,South,Cash
+2432,2024-08-26 12:00:00,Charger,Accessories,14.88,6,46.0,3.9,East,Cash
+2433,2024-08-26 16:00:00,Case,Electronics,127.88,13,35.0,2.3,North,Bank Transfer
+2434,2024-08-26 20:00:00,Headphones,Peripherals,244.83,14,61.0,2.2,North,PayPal
+2435,2024-08-27 00:00:00,Headphones,Peripherals,50.6,7,25.0,1.6,West,PayPal
+2436,2024-08-27 04:00:00,Phone,Electronics,,12,48.0,2.1,South,PayPal
+2437,2024-08-27 08:00:00,Case,Accessories,26.96,6,51.0,2.7,South,Bank Transfer
+2438,2024-08-27 12:00:00,Charger,Electronics,149.61,6,24.0,3.9,East,Credit Card
+2439,2024-08-27 16:00:00,Keyboard,,61.34,12,53.0,2.3,South,Bank Transfer
+2440,2024-08-27 20:00:00,Tablet,Electronics,49.35,3,35.0,2.3,North,Cash
+2441,2024-08-28 00:00:00,Laptop,Accessories,$74.67,12,55.0,2.1,South,Bank Transfer
+2442,2024-08-28 04:00:00,Phone,Electronics,52.58,13,26.0,2.9,South,Credit Card
+2443,2024-08-28 08:00:00,Headphones,Accessories,,14,26.0,1.7,Central,Credit Card
+2444,2024-08-28 12:00:00,Tablet,Electronics,$25.81,8,63.0,2.9,North,Cash
+2445,2024-08-28 16:00:00,Tablet,Peripherals,23.01,12,25.0,3.8,South,PayPal
+2446,2024-08-28 20:00:00,Laptop,Electronics,13.69,7,68.0,,South,Credit Card
+2447,2024-08-29 00:00:00,Keyboard,Electronics,31.82,7,52.0,1.0,West,Credit Card
+2448,2024-08-29 04:00:00,Keyboard,Peripherals,18.32,6,35.0,1.3,South,Credit Card
+2449,2024-08-29 08:00:00,Case,Accessories,67.9,5,22.0,3.1,South,Cash
+2450,2024-08-29 12:00:00,Headphones,Accessories,55.75,10,31.0,4.4,Central,Credit Card
+2451,2024-08-29 16:00:00,,Electronics,,8,45.0,1.0,North,PayPal
+2452,2024-08-29 20:00:00,Charger,Peripherals,98.41,5,47.0,4.7,East,Cash
+2453,2024-08-30 00:00:00,Keyboard,Accessories,,9,21.0,1.4,North,PayPal
+2454,2024-08-30 04:00:00,Tablet,Electronics,78.09,9,56.0,4.4,West,Credit Card
+2455,2024-08-30 08:00:00,Laptop,Peripherals,4.29,1,37.0,2.9,North,Credit Card
+2456,2024-08-30 12:00:00,Charger,Accessories,398.27,6,,3.6,South,PayPal
+2457,2024-08-30 16:00:00,Case,Accessories,115.23,7,45.0,3.0,West,Cash
+2458,2024-08-30 20:00:00,Headphones,Peripherals,386.22,3,29.0,2.9,North,Cash
+2459,2024-08-31 00:00:00,Case,Peripherals,162.51,7,19.0,4.3,West,PayPal
+2460,2024-08-31 04:00:00,Tablet,Peripherals,198.45,11,60.0,4.0,East,Credit Card
+2461,2024-08-31 08:00:00,Charger,Peripherals,67.04,11,31.0,2.9,North,Bank Transfer
+2462,2024-08-31 12:00:00,Charger,Electronics,$42.0,7,39.0,1.4,South,PayPal
+2463,2024-08-31 16:00:00,Charger,Peripherals,79.32,14,48.0,1.5,WEST,PayPal
+2464,2024-08-31 20:00:00,Tablet,Accessories,26.88,13,40.0,,Central,PayPal
+2465,2024-09-01 00:00:00,Tablet,Accessories,84.26,11,65.0,3.1,West,Credit Card
+2466,2024-09-01 04:00:00,Case,Electronics,3.95,2,37.0,2.9,Central,Cash
+2467,2024-09-01 08:00:00,Phone,Accessories,$56.99,7,55.0,3.7,South,Credit Card
+2468,2024-09-01 12:00:00,Case,Accessories,209.49,1,21.0,4.4,East,PayPal
+2469,2024-09-01 16:00:00,Headphones,Peripherals,60.0,5,32.0,3.5,Central,Credit Card
+2470,2024-09-01 20:00:00,Laptop,Accessories,307.2,9,41.0,4.1,East,Credit Card
+2471,2024-09-02 00:00:00,Charger,Electronics,41.94,7,42.0,4.1,West,PayPal
+2472,2024-09-02 04:00:00,Phone,Peripherals,8878.21,7,18.0,2.4,South,Credit Card
+2473,2024-09-02 08:00:00,Laptop,Peripherals,22.69,11,24.0,2.1,,Bank Transfer
+2474,2024-09-02 12:00:00,Phone,Electronics,142.87,13,48.0,4.2,West,Credit Card
+2475,2024-09-02 16:00:00,Keyboard,Peripherals,68.9,12,29.0,2.5,North,Credit Card
+2476,2024-09-02 20:00:00,Keyboard,Peripherals,43.83,2,59.0,4.6,West,Cash
+2477,2024-09-03 00:00:00,Monitor,Electronics,4.16,8,22.0,1.3,East,Cash
+2478,2024-09-03 04:00:00,Keyboard,Peripherals,42.34,3,61.0,1.2,South,PayPal
+2479,2024-09-03 08:00:00,Case,Electronics,67.59,8,67.0,4.7,South,PayPal
+2480,2024-09-03 12:00:00,Keyboard,Electronics,125.05,3,59.0,3.6,West,Cash
+2481,2024-09-03 16:00:00,Tablet,Accessories,,10,55.0,2.5,North,Bank Transfer
+2482,2024-09-03 20:00:00,Charger,Accessories,417.81,7,29.0,4.0,East,Credit Card
+2483,2024-09-04 00:00:00,,Peripherals,189.86,2,56.0,3.7,West,Bank Transfer
+2484,2024-09-04 04:00:00,Laptop,Peripherals,31.12,4,35.0,3.1,West,Bank Transfer
+2485,2024-09-04 08:00:00,Monitor,Electronics,40.25,11,19.0,1.4,South,Cash
+2486,2024-09-04 12:00:00,Monitor,Peripherals,114.31,6,27.0,4.2,,PayPal
+2487,2024-09-04 16:00:00,Monitor,Electronics,,11,32.0,4.5,North,Credit Card
+2488,2024-09-04 20:00:00,Laptop,Electronics,278.2,9,47.0,1.7,South,PayPal
+2489,2024-09-05 00:00:00,Laptop,Peripherals,651.57,5,61.0,4.4,West,Bank Transfer
+2490,2024-09-05 04:00:00,Laptop,Electronics,526.99,13,34.0,4.5,South,Bank Transfer
+2491,2024-09-05 08:00:00,Laptop,Accessories,243.21,9,21.0,3.2,South,PayPal
+2492,2024-09-05 12:00:00,Monitor,Peripherals,92.56,5,24.0,3.6,Central,PayPal
+2493,2024-09-05 16:00:00,Monitor,Accessories,210.47,10,58.0,2.5,South,Cash
+2494,2024-09-05 20:00:00,Phone,Peripherals,287.56,8,48.0,2.1,South,PayPal
+2495,2024-09-06 00:00:00,,Electronics,47.12,13,68.0,3.9,East,PayPal
+2496,2024-09-06 04:00:00,Charger,Peripherals,32.05,13,56.0,4.4,South,Cash
+2497,2024-09-06 08:00:00,Keyboard,Accessories,25.34,1,51.0,3.6,North,PayPal
+2498,2024-09-06 12:00:00,Keyboard,Electronics,22.73,7,23.0,,West,Bank Transfer
+2499,2024-09-06 16:00:00,Tablet,Peripherals,13.71,4,67.0,1.6,East,PayPal
+2500,2024-09-06 20:00:00,Monitor,Peripherals,70.1,5,55.0,1.2,South,Credit Card
+1548,2024-04-01 04:00:00,Headphones,Electronics,63.83,13,53.0,4.9,North,PayPal
+1985,2024-06-13 00:00:00,Keyboard,Accessories,156.67,4,21.0,4.2,North,Credit Card
+1713,2024-04-28 16:00:00,Laptop,Electronics,145.92,11,63.0,1.1,West,Cash
+1639,2024-04-16 08:00:00,Phone,Peripherals,306.47,2,,1.7,South,PayPal
+1472,2024-03-19 12:00:00,Keyboard,Electronics,128.75,10,63.0,2.8,West,Cash
+2150,2024-07-10 12:00:00,Laptop,,60.71,5,32.0,3.0,East,PayPal
+1393,2024-03-06 08:00:00,Keyboard,Peripherals,350.96,8,41.0,3.0,North,Credit Card
+2159,2024-07-12 00:00:00,Headphones,Peripherals,,14,18.0,,Central,Credit Card
+2022,2024-06-19 04:00:00,Laptop,Electronics,21.34,9,24.0,1.2,South,Credit Card
+1427,2024-03-12 00:00:00,Laptop,Peripherals,31.11,13,38.0,3.1,North,Bank Transfer
+2133,2024-07-07 16:00:00,Case,Electronics,10.77,3,29.0,1.5,West,Bank Transfer
+1417,2024-03-10 08:00:00,Charger,Accessories,44.36,12,23.0,4.8,West,PayPal
+1718,2024-04-29 12:00:00,Headphones,Peripherals,102.6,10,18.0,1.7,Central,Bank Transfer
+1979,2024-06-12 00:00:00,Keyboard,Accessories,9.22,10,53.0,,East,Cash
+1836,2024-05-19 04:00:00,Headphones,Peripherals,101.85,13,52.0,4.8,East,Credit Card
+1829,2024-05-18 00:00:00,Monitor,Accessories,274.94,8,25.0,1.8,Central,Bank Transfer
+1805,2024-05-14 00:00:00,Case,Accessories,26.97,2,65.0,2.6,East,Cash
+1748,2024-05-04 12:00:00,Monitor,Electronics,,1,28.0,3.0,South,Cash
+1072,2024-01-12 20:00:00,Phone,Electronics,125.15,14,35.0,1.5,North,Cash
+1699,2024-04-26 08:00:00,Phone,Peripherals,86.62,11,34.0,1.8,South,PayPal

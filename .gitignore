@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
+docx_output.txt
+read_docx_scratch.py
+generate_data.py
