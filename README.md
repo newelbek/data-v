@@ -110,8 +110,10 @@ Two sample datasets are included in `sample_data/` for demonstration:
 
 ## 👥 Team
 
-- [Your Name Here]
-- [Partner Name Here]
+- Elbek Makhmudov
+00021960
+- Nodiraxon Sanoyeva 
+00021977
 
 ---
 
