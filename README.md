@@ -1,5 +1,7 @@
 # 📊 Data Wrangler & Visualizer Pro
 
+**🟢 Live App URL:** [https://data-v-ugpqwdvszubn8uezzkbc2x.streamlit.app/](https://data-v-ugpqwdvszubn8uezzkbc2x.streamlit.app/)
+
 > AI-Assisted Data Preparation Studio — built with Streamlit
 
 A comprehensive, interactive data wrangling and visualization application that lets users upload datasets, clean and transform them through an intuitive UI, build dynamic visualizations, and export results — all within the browser.
